@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Shop playbook</title>
+<style>
+  :root { --ink:#16181d; --mute:#5c6370; --line:#e3e5e9; --bg:#fff; --soft:#f6f7f8; --accent:#0b57d0; --ok:#1a7f4b; --prop:#9a5b00; --open:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:48px 24px 96px; }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 8px; letter-spacing:-0.01em; }
+  h2 { font-size:22px; margin:56px 0 12px; padding-top:24px; border-top:1px solid var(--line); }
+  h3 { font-size:17px; margin:28px 0 8px; }
+  p { margin:0 0 12px; }
+  a { color:var(--accent); }
+  .sub { color:var(--mute); margin-bottom:24px; }
+  nav { font-size:14px; margin:20px 0 0; display:flex; flex-wrap:wrap; gap:6px 18px; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:1px 6px; border:1px solid currentColor; border-radius:3px; vertical-align:2px; margin-right:6px; white-space:nowrap; }
+  .agreed { color:var(--ok); } .proposed { color:var(--prop); } .open { color:var(--open); } .fact { color:var(--mute); }
+  .box { background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin:16px 0; }
+  .slide { border:1px solid var(--ink); border-radius:8px; padding:28px 28px 22px; margin:16px 0; }
+  .slide h3 { margin:0 0 16px; font-size:24px; }
+  .slide ol { margin:0; padding-left:22px; } .slide li { margin-bottom:12px; }
+  .slide small { color:var(--mute); display:block; margin-top:14px; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; margin:12px 0 20px; }
+  th, td { text-align:left; vertical-align:top; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--mute); }
+  td.d { white-space:nowrap; color:var(--mute); width:96px; }
+  td.w { width:150px; color:var(--mute); }
+  ul, ol { padding-left:22px; margin:0 0 12px; } li { margin-bottom:6px; }
+  .steps { counter-reset:s; list-style:none; padding:0; }
+  .steps li { counter-increment:s; position:relative; padding:10px 0 10px 44px; border-bottom:1px solid var(--line); margin:0; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:10px; width:28px; height:28px; border-radius:50%; background:var(--ink); color:#fff; font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .who { font-size:12px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--mute); display:block; }
+  code { background:var(--soft); padding:1px 5px; border-radius:3px; font-size:13.5px; }
+  .q { font-size:18px; font-weight:600; margin:6px 0 10px; }
+  .muted { color:var(--mute); font-size:14px; }
+
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin:28px 0 0; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .tabs button { font:inherit; font-weight:600; font-size:15px; color:var(--mute); background:none; border:0; border-bottom:2px solid transparent; padding:12px 14px; margin-bottom:-1px; cursor:pointer; }
+  .tabs button[aria-selected="true"] { color:var(--ink); border-bottom-color:var(--ink); }
+  .panel[hidden] { display:none; }
+  .panel > h2:first-child { border-top:0; margin-top:28px; padding-top:0; }
+  td.n { width:34px; color:var(--mute); }
+  td.s { width:120px; white-space:nowrap; }
+  .why { color:var(--mute); display:block; margin-top:3px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:16px; } @media (max-width:640px){ .cols{ grid-template-columns:1fr; } }
+  .cols .box { margin:0; }
+  .box h4 { margin:0 0 6px; font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>TikTok Shop playbook</h1>
+<p class="sub">Draft 2, Dec 14, 2026. For Tony's ask in #proj-brand-portal: answer "Does this work with TikTok Shop?" with "yes, and it's on this slide."</p>
+
+<div class="box">
+  <strong>Where this stands.</strong> The sales answer and the campaign flow below are drafted and ready for review. They rest on one thing we do not have yet: a list of which creators are approved for TikTok Shop. Today the portal has no such field, so point 1 on the slide becomes true the day the question ships and creators answer it. Tony has told PMD this lands in January.
+  <p style="margin:10px 0 0">Every item is tagged <span class="tag agreed">Agreed</span> <span class="tag proposed">Proposed</span> <span class="tag open">Open</span> or <span class="tag fact">Checked</span> with who and when.</p>
+</div>
+
+<div class="tabs" role="tablist">
+  <button role="tab" data-tab="playbook" aria-selected="true">Playbook</button>
+  <button role="tab" data-tab="product" aria-selected="false">Product work</button>
+  <button role="tab" data-tab="competitors" aria-selected="false">Competitors</button>
+</div>
+
+<section class="panel" id="panel-playbook">
+<nav>
+  <a href="#slide">1. The slide</a>
+  <a href="#know">2. How we know who is on TikTok Shop</a>
+  <a href="#flow">3. How the campaign works</a>
+  <a href="#watch">4. Watch-outs</a>
+  <a href="#next">5. Next steps and open questions</a>
+  <a href="#tony">6. Every time Tony mentioned it</a>
+</nav>
+
+<h2 id="slide">1. The slide</h2>
+<p><span class="tag proposed">Proposed</span> Julia, Dec 14. Built on Tony's two points from Dec 14. Wording not yet reviewed by Tony.</p>
+
+<div class="slide">
+  <h3>Yes, it works with TikTok Shop</h3>
+  <ol>
+    <li><strong>We match you with TikTok Shop creators only.</strong><br>We know which of our creators are approved TikTok Shop affiliates, so every creator in your campaign can tag your Shop products.</li>
+    <li><strong>Same campaign, with a shoppable video at the end.</strong><br>You pick the products and approve the creators. We gift, brief, follow up and review as usual. Each creator posts a TikTok video tagged to your TikTok Shop product, and sales and commission run through your Seller Center.</li>
+  </ol>
+  <small>What we need from you: a live TikTok Shop, the Shop link for each product in the campaign, and the commission you want to offer.</small>
+</div>
+
+<h3>The spoken version</h3>
+<p>"Yes. We ask every creator whether they're approved for TikTok Shop, so we can fill your campaign with only those creators. The campaign runs the same way: you approve creators, we ship the gift and manage everything. The difference is the creator tags your TikTok Shop product in the video, so viewers can buy in the app and you see the sales in Seller Center."</p>
+
+<h3>What is safe to say, and when</h3>
+<table>
+  <tr><th>Claim</th><th>Today</th><th>Becomes true when</th></tr>
+  <tr><td>Approved creators can tag your Shop product in their campaign video</td><td>Yes. Already in the EDJY email (Dec 3)</td><td></td></tr>
+  <tr><td>We know who our TikTok Shop creators are</td><td>No. No field in the portal profile</td><td>The question is live and in-portal creators have answered</td></tr>
+  <tr><td>We can run a campaign with TikTok Shop creators only</td><td>No</td><td>We know the count per vertical is big enough to fill 25 to 50 spots</td></tr>
+  <tr><td>We can show creators' GMV or sales history</td><td>No. Tony told EDJY the same (Dec 2)</td><td>Not planned. Brand can look creators up in Seller Center</td></tr>
+  <tr><td>We are a TikTok Shop partner</td><td>No. Do not say this</td><td>Separate TikTok certification, not planned</td></tr>
+</table>
+
+<h2 id="know">2. How we know who is on TikTok Shop</h2>
+
+<h3>Step 0, no engineering: ask the creators we already have</h3>
+<p><span class="tag proposed">Proposed</span> Julia, Dec 14. Can go out this week.</p>
+<ul>
+  <li>One SMS or email from Hannah to in-portal creators who have a TikTok account, with a one-question form.</li>
+  <li>Katie or Logan keeps the answers in a sheet until the portal field exists. That is enough for Tony to say point 1 on the next call and for Logan to match PMD's campaign 2.</li>
+  <li>Wording goes to Tony first. He asked to review before it goes out broadly (Dec 10).</li>
+</ul>
+
+<h3>Step 1: the question in onboarding and in portal settings</h3>
+<p><span class="tag agreed">Agreed</span> Tony, Dec 11 and Dec 14: add it to onboarding with the birthday question, and send creators already in the portal to fill it out. Julia has it on this week's list.</p>
+<div class="box">
+  <p class="muted" style="margin:0">Draft wording <span class="tag proposed">Proposed</span> adapted from Benny's Dec 2 suggestion</p>
+  <p class="q">Are you approved to tag TikTok Shop products in your videos?</p>
+  <p style="margin:0">Yes &nbsp;·&nbsp; No &nbsp;·&nbsp; Not sure</p>
+  <p class="muted" style="margin:10px 0 0">If yes: "Paste a link to one of your videos with a product tagged" (optional). Only shown to creators with a TikTok account.</p>
+</div>
+<ul>
+  <li>Store "said yes" and "verified" as two separate things. A recent shoppable video link, or a showcase lookup, turns a yes into verified.</li>
+  <li>Keep it optional. It should never block a creator from normal campaigns.</li>
+</ul>
+
+<h3>Step 2: check without asking</h3>
+<p><span class="tag open">Open</span> Logan asked for this on Dec 2, before asking creators. Benny found options but nothing has been tested.</p>
+<ul>
+  <li><strong>Do not use our existing flag.</strong> <span class="tag fact">Checked</span> Dec 14 in the backend: <code>is_commerce_user</code> is set to true whenever the scraper returns a <code>commerceUserInfo</code> object at all, not when its value is true (<code>payload_normalizer.rb</code> line 63). Benny found records marked true where the real value is false.</li>
+  <li><strong>Do not use follower count.</strong> Meeting TikTok's threshold is not the same as being approved. Reported rules: 1,000 followers to apply in the US, a limited pilot under 5,000, and a shop can invite a creator with zero followers. These come from Katie (Dec 2) and third-party guides, and TikTok changes them often.</li>
+  <li><strong>Worth testing:</strong> a creator showcase lookup by handle (SocialCrawl or an Apify scraper, both named by Benny) against 10 creators we know are affiliates and 10 we know are not.</li>
+  <li><strong>The check that settles it per campaign:</strong> before we ship, the creator confirms they can add this exact product to their showcase. Product-level restrictions exist, so being approved in general is not always enough.</li>
+</ul>
+
+<h2 id="flow">3. How the campaign works with TikTok Shop</h2>
+<p><span class="tag proposed">Proposed</span> Julia, Dec 14. Mechanics from Benny's Dec 2 answers to Tony and TikTok's Seller Center help pages. Not yet run end to end with a brand.</p>
+<p>The main point for brands and for engineering: <strong>nothing changes in how the product is ordered or shipped.</strong> Receiving the gift and tagging a Shop product are separate steps. The change is one eligibility check before we ship and one link check before the video goes live.</p>
+
+<ol class="steps">
+  <li><span class="who">Brand, at onboarding</span>Tells us they sell on TikTok Shop. Gives us the TikTok Shop link for each product in the campaign and the commission rate they offer creators.</li>
+  <li><span class="who">Brand, in Seller Center</span>Makes those products available to our creators. Either an open collaboration (any eligible creator can add the product) or a target collaboration (the brand invites specific creators at a set rate). If both exist, the target rate wins.</li>
+  <li><span class="who">Benable, matching</span>Matches only from creators marked TikTok Shop approved. Brand approves creators in the portal as usual.</li>
+  <li><span class="who">Creator, before we ship</span>Adds the brand's product to their TikTok showcase and confirms it worked. If they cannot add it, they move to the regular version of the campaign or we swap them.</li>
+  <li><span class="who">Benable and brand</span>Gift ships through the portal and Shopify as today. We do not use TikTok's sample system, so the creator does not owe TikTok a post. Our brief and the Content Guarantee cover that.</li>
+  <li><span class="who">Creator</span>Films to the brief. When posting on TikTok, taps Add link, then Products, and picks the brand's product. The video is now shoppable.</li>
+  <li><span class="who">Benable, review</span>Same content review as today, plus one new check: the right Shop product is tagged.</li>
+  <li><span class="who">Brand</span>Sees orders, sales and commission per creator in Seller Center. TikTok pays the commission. Benable still reports posts, reach and engagement.</li>
+</ol>
+
+<h3>What changes in the product</h3>
+<table>
+  <tr><th>Where</th><th>Change</th><th>Size</th></tr>
+  <tr><td>Creator onboarding and settings</td><td>The TikTok Shop question</td><td>Small. Rides with birthday</td></tr>
+  <tr><td>Admin and matching</td><td>Filter creators by TikTok Shop status</td><td>Small</td></tr>
+  <tr><td>Campaign setup</td><td>"This campaign uses TikTok Shop" plus a Shop link per product</td><td>Small. Can be an admin note for the first pilot</td></tr>
+  <tr><td>Creator brief</td><td>A TikTok Shop step with the product link and how to tag it</td><td>Copy only for the pilot</td></tr>
+  <tr><td>Content review</td><td>Checklist line: Shop product tagged</td><td>Manual for the pilot</td></tr>
+</table>
+
+<h3>Pilot</h3>
+<p><span class="tag proposed">Proposed</span> Julia, Dec 14. Run the flow by hand once before building anything past the question.</p>
+<ul>
+  <li><strong>PMD Beauty, campaign 2.</strong> Their CEO asked on Dec 11 whether creators can link to their TikTok Shop, and Tony replied that it should be in their next campaign.</li>
+  <li><strong>EDJY</strong> if they sign. TikTok Shop is their biggest creator pain, their open commission is about 12% and they would go to 15%.</li>
+</ul>
+
+<h3>Not on this slide: managing TikTok Shop for the brand</h3>
+<p><span class="tag open">Open</span> Tony, Dec 2, "just to plant a seed." A separate offer where we do TikTok Shop sourcing and vetting, outreach, and first-pass content review for brands that already use Euka or similar. Benny's rough size: 2 to 4 weeks for a hand-run pilot, months for a real integration. This playbook covers only the campaign add-on above.</p>
+
+<h2 id="watch">4. Watch-outs</h2>
+<ul>
+  <li><strong>The pool gets smaller.</strong> "TikTok Shop creators only" filters an already filtered pool. We do not know the count yet. Until we do, offer "prioritize TikTok Shop creators" (what brands asked Tony for on Dec 10) before promising "only."</li>
+  <li><strong>Quality.</strong> In the Jun 17 matching call, heavy TikTok Shop posters ("a new video five times a day with a new product") were named as a profile we screen out. TikTok Shop approved must be an extra filter on top of our quality bar, not a way around it.</li>
+  <li><strong>Brands will ask for GMV.</strong> EDJY did. We do not have it. The honest answer: you approve every creator, and you can look up any handle in Seller Center's Find Creators.</li>
+  <li><strong>Disclosure.</strong> A commission is a material connection on top of the gift. Needs one line in the brief and a check against the terms update Julia posted Dec 14. <span class="tag open">Open</span></li>
+  <li><strong>Creators know TikTok Shop's bad side.</strong> In our calls they describe automated outreach, incomplete briefs and rounds of revisions (Sophia Apr 1, Haddy Jul 14). A full brief up front is what we do differently, and it is worth saying to creators.</li>
+  <li><strong>US only for now.</strong> The eligibility rules above are US rules. Ethique's New Zealand creators would be a separate question.</li>
+</ul>
+
+<h2 id="next">5. Next steps and open questions</h2>
+<table>
+  <tr><th>What</th><th>Who</th><th>Status</th></tr>
+  <tr><td>Tony reviews the slide wording and the creator question</td><td class="w">Tony</td><td><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td>Send the one-question form to in-portal creators with a TikTok account</td><td class="w">Julia, Katie</td><td><span class="tag proposed">Proposed</span> this week</td></tr>
+  <tr><td>Question in onboarding and settings, with birthday</td><td class="w">Julia, Nisarg, Nathan</td><td><span class="tag agreed">Agreed</span> Tony Dec 11. Julia said January is reasonable</td></tr>
+  <tr><td>How many in-portal creators have TikTok connected, and how many say yes, by vertical</td><td class="w">Benny, Logan</td><td><span class="tag open">Open</span></td></tr>
+  <tr><td>Test a showcase lookup on 20 known creators</td><td class="w">Logan, Benny</td><td><span class="tag open">Open</span></td></tr>
+  <tr><td>Fix or stop using <code>is_commerce_user</code></td><td class="w">Nisarg</td><td><span class="tag open">Open</span></td></tr>
+  <tr><td>Ask PMD for their Shop product links and commission, and whether they use open or target collaborations</td><td class="w">Katie</td><td><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td>Sienna's creator-side TikTok Shop walkthrough (owed since Jul 30) to write the creator brief step from real screens</td><td class="w">Julia</td><td><span class="tag open">Open</span></td></tr>
+  <tr><td>Does the brand need to give us Seller Center access (Affiliate Manager role), or do they send the invites themselves?</td><td class="w">Tony, Katie</td><td><span class="tag open">Open</span></td></tr>
+  <tr><td>Is there a price for this, or is it included?</td><td class="w">Tony</td><td><span class="tag open">Open</span></td></tr>
+</table>
+
+<h2 id="tony">6. Every time Tony mentioned it</h2>
+<p class="muted">Searched Slack (all channels and DMs Julia can see), Granola transcripts and notes, and Gmail on Dec 14. Tony's own sales calls are not in Julia's Granola, so the brand calls he refers to are only visible through his Slack recaps.</p>
+
+<h3>The ask (Dec 2 to Dec 14)</h3>
+<table>
+  <tr><td class="d">Dec 14, 4:38pm</td><td>"We need to figure out the tiktok shop playbook." Wants to answer yes with a slide: match only with TikTok Shop creators, and how the campaign works. It was the number 1 question in that day's brand demo. <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1797284289492309?thread_ts=1797284113.788889&cid=C0A8ZGP3EJE">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Dec 14, 11:44am</td><td>DM on Julia's week list: with the birthday question, include "the TikTok Shop thing." Julia: yes. <a href="https://happy-ventures.slack.com/archives/D0ADXM3JMU5/p1797266672180489">DM</a></td></tr>
+  <tr><td class="d">Dec 11, 6:49pm</td><td>"We should def add TikTok shop question to onboarding in next week or two with bday and send anyone already in portal to fill it out." <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1797032991640439">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Dec 11, 6:48pm</td><td>Email to PMD's CEO, who asked if creators can link to PMD's TikTok Shop: we are launching a setup where creators tell us if they are approved, then we instruct them to link through your Shop. "Launching in January," should be in PMD's next campaign. <a href="https://mail.google.com/mail/#all/thread-f:1882062924173335681|msg-f:1884325607419469334">Gmail</a></td></tr>
+  <tr><td class="d">Dec 11, 6:23pm</td><td>"What's our plan on TikTok shop?" The rate of brands asking which creators are eligible "is insane right now." Asks if it is in onboarding and how current portal creators will answer. Katie: not added yet. Julia: January seems reasonable. <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1797031436845489">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Dec 10, 11:24am</td><td>"I'm at my 5th call in the past 2 weeks of brands asking if we know who is on TikTok Shop and prioritize those." Get the info for in-portal creators, ask others in onboarding, figure out the wording. He will review before it goes out broadly. <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1796919869765409">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Dec 3</td><td>EDJY follow-up email he wrote for Blair: "Creators who are approved for TikTok Shop can link their videos right to your products, and it's an area we're actively building out." <a href="https://happy-ventures.slack.com/archives/C0B1W1YAV35/p1796321747384199?thread_ts=1796321747.384199&cid=C0B1W1YAV35">#sdr-pipeline</a></td></tr>
+  <tr><td class="d">Dec 2, 8:15pm</td><td>First ask to the team: brands increasingly want creators who are also approved for TikTok Shop. Do we know who is eligible? Can we see it on their account? Do we ask in onboarding? Benny, Logan and Katie replied in thread. <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1796260532603289?thread_ts=1796260532.603289&cid=C0A8ZGP3EJE">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Dec 2, 8:10pm</td><td>After the EDJY call: would three features win her? We handle TikTok Shop sourcing and vetting, all outreach, and first-pass content review. "CC Julia just to plant a seed." <a href="https://happy-ventures.slack.com/archives/C0BT5VAAYHE/p1796260207778369?thread_ts=1796252490.867519&cid=C0BT5VAAYHE">#proj-competitive-research</a></td></tr>
+  <tr><td class="d">Dec 2, 6:01pm</td><td>EDJY uses ShopMy, does not see a need for Benable, but needs a lot of help with TikTok Shop and Euka's gaps. Benny's recap is in the thread. <a href="https://happy-ventures.slack.com/archives/C0BT5VAAYHE/p1796252490867519?thread_ts=1796252490.867519&cid=C0BT5VAAYHE">#proj-competitive-research</a></td></tr>
+  <tr><td class="d">Dec 2, 3:34pm</td><td>Asks Benny which competitors have a TikTok Shop offering (JoinBrands, Insense, Superfiliate, Statusphere). Then: how would we set it up, do we need TikTok approval, do creators have to order through TikTok Shop, how can we tell a creator is in it. <a href="https://happy-ventures.slack.com/archives/C0BT5VAAYHE/p1796243648707469?thread_ts=1796243648.707469&cid=C0BT5VAAYHE">#proj-competitive-research</a></td></tr>
+</table>
+
+<h3>Earlier mentions</h3>
+<table>
+  <tr><td class="d">Nov 19</td><td>Brand fit call. Micah asked where TikTok Shop brands fall. Tony: if the offer is compelling and the vertical fits, for example a lesser-known beauty brand with a $60 product plus $50, we could fill it. Granola: "Brand fit criteria and creator supply strategy."</td></tr>
+  <tr><td class="d">Oct 9</td><td>Standup. Describing the "creator swarms" UGC playbook he sees agencies pitch every day: "TikTok Shop. It's like a whole thing that people are doing these days."</td></tr>
+  <tr><td class="d">Aug 27</td><td>Competitor pricing ask: wants specialized platforms like Social Cat or Insense, "not TikTok Shop, obviously." <a href="https://happy-ventures.slack.com/archives/C0BT5VAAYHE/p1787857503061339?thread_ts=1787857503.061339&cid=C0BT5VAAYHE">#proj-competitive-research</a></td></tr>
+  <tr><td class="d">Aug 18</td><td>Card on file debate: TikTok Shop and Stack Influence both run fine on creators paying out of pocket and being reimbursed, so he is less worried about asking for a card. <a href="https://happy-ventures.slack.com/archives/C0A8ZGP3EJE/p1787097518137599?thread_ts=1787097486.158429&cid=C0A8ZGP3EJE">#proj-brand-portal</a></td></tr>
+  <tr><td class="d">Jul 28</td><td>Call with Sophia, an Indonesian affiliate marketer on TikTok Shop who drove 1,000+ signups. Sees an affiliate persona we do not serve yet. <a href="https://happy-ventures.slack.com/archives/C03A1F513CN/p1785248405020899">#smaller-team</a></td></tr>
+  <tr><td class="d">Jul 15</td><td>Competitor list: TikTok Shop sits under "creator commerce platforms with paid brand-side tools" next to ShopMy and LTK. <a href="https://happy-ventures.slack.com/archives/C0AHSQH7ZU1/p1784153613011409?thread_ts=1784153590.330359&cid=C0AHSQH7ZU1">Group DM</a></td></tr>
+  <tr><td class="d">Mar 25</td><td>Recap of the Hanah Bae call: "TikTok Shop is winning her time because the affiliate link is automatic." If we make link and attribution automatic, that is a differentiator. <a href="https://happy-ventures.slack.com/archives/C0A86GJ2N4V/p1774472875177909?thread_ts=1774472591.397559&cid=C0A86GJ2N4V">#calls-with-biz-and-brands</a></td></tr>
+</table>
+<p class="muted">Related, not about the playbook: the Nov 24 and Dec 7 standups mention that the person who runs Ulta's TikTok Shop is doing a thought-leader LinkedIn post about the Brand Portal. I read those as short excerpts only, so the speaker is not confirmed.</p>
+
+<h3>Sources for the mechanics</h3>
+<ul class="muted">
+  <li>TikTok Seller Center help: <a href="https://ads.tiktok.com/help/article/about-target-collaborations-in-seller-center?lang=en">target collaborations</a>, <a href="https://ads.tiktok.com/help/article/about-open-collaborations-in-seller-center">open collaborations</a>, <a href="https://ads.tiktok.com/help/article/roles-and-permissions-in-seller-center?lang=en">roles and permissions</a></li>
+  <li>Eligibility numbers are from third-party guides (<a href="https://creatorsagency.co/blog/tiktok-shop-affiliate-requirements-2026">creatorsagency.co</a>, <a href="https://virlo.ai/blog/tiktok-shop-affiliate-program">virlo.ai</a>) and Katie's Dec 2 message. I did not read TikTok's own eligibility policy page, so treat the numbers as unconfirmed.</li>
+  <li>Backend: <code>app/services/brand_portal/data/tiktok/payload_normalizer.rb</code> line 63.</li>
+</ul>
+
+</section>
+
+<section class="panel" id="panel-product" hidden>
+
+<h2>Product work</h2>
+<p>What has to be built so the slide is true, in the order it is needed. The rule: run it by hand with one brand first, and only build what the pilot proves we need.</p>
+
+<div class="box">
+  <strong>The short version.</strong> One build is needed for January: a TikTok Shop answer on the creator profile, and a way to filter on it. That alone makes point 1 of the slide true. Everything for point 2 (how the campaign runs) can be done with brief copy and manual checks for the PMD pilot, then built after.
+</div>
+
+<h3>Now: no engineering (this week)</h3>
+<table>
+  <tr><th></th><th>What</th><th>Who</th><th>Status</th></tr>
+  <tr><td class="n">0a</td><td>One-question form to in-portal creators with a TikTok account. Answers kept in a sheet.<span class="why">Why: Tony can say "we know who they are" before any build ships, and we learn the real count.</span></td><td class="w">Julia, Katie</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">0b</td><td>Tony signs off the question wording.<span class="why">Why: he asked to review before it goes out broadly (Dec 10).</span></td><td class="w">Tony</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">0c</td><td>Ask PMD for their Shop product links, commission rate, and whether they use open or target collaborations.<span class="why">Why: we cannot write the creator step without the brand's real setup.</span></td><td class="w">Katie</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+</table>
+
+<h3>Build 1: know who is on TikTok Shop (January)</h3>
+<p class="muted">This is what Tony told PMD is launching in January.</p>
+<table>
+  <tr><th></th><th>What</th><th>Where</th><th>Status</th></tr>
+  <tr><td class="n">1</td><td><strong>TikTok Shop question in creator onboarding</strong>, next to birthday. Yes / No / Not sure, plus an optional link to a video with a product tagged. Only shown to creators with a TikTok account.<span class="why">Why: every new creator answers once, so the list stays current without outreach.</span></td><td class="w">Creator portal, mobile app, creator profile API</td><td class="s"><span class="tag agreed">Agreed</span><br>Tony Dec 11</td></tr>
+  <tr><td class="n">2</td><td><strong>"Finish your profile" step for creators already in the portal.</strong> One screen that asks for whatever is missing: birthday and TikTok Shop now, more later. Reached from a portal prompt and from an SMS or email link. Also editable in settings.<span class="why">Why: Tony expects "more and more of these things we need older creators to add." Build the container once.</span></td><td class="w">Creator portal, mobile app, Notification Studio</td><td class="s"><span class="tag agreed">Agreed</span> in principle<br>Tony Dec 11</td></tr>
+  <tr><td class="n">3</td><td><strong>TikTok Shop filter and column in admin and matching.</strong> Two states kept apart: "said yes" and "verified." An admin can mark a creator verified. Benny can read both.<span class="why">Why: Logan has to match on it, and a creator's yes is not proof.</span></td><td class="w">Admin creator list, matching tool</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">4</td><td><strong>Fix or retire <code>is_commerce_user</code>.</strong> It is true whenever the scraper returns a commerce object, whatever its value.<span class="why">Why: someone will filter on it and trust it.</span></td><td class="w">Backend, TikTok payload normalizer</td><td class="s"><span class="tag open">Open</span></td></tr>
+</table>
+
+<h3>Pilot: run one TikTok Shop campaign by hand (PMD campaign 2)</h3>
+<table>
+  <tr><th></th><th>What</th><th>How, with no build</th><th>Status</th></tr>
+  <tr><td class="n">5</td><td>Campaign is marked TikTok Shop and each product has its Shop link</td><td>Admin note on the campaign. Links pasted into the brief.</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">6</td><td>Creator confirms they can add the product to their showcase before we ship</td><td>SMS from Hannah after they accept. Swap anyone who cannot.</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">7</td><td>Brief tells the creator how to tag the product</td><td>Copy block in the brief. Written from Sienna's walkthrough.</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">8</td><td>Review checks the product is tagged</td><td>Katie's team opens the live video and looks. One line on the review checklist.</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+  <tr><td class="n">9</td><td>Sales</td><td>PMD reads them in Seller Center and tells us. We do not report them.</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
+</table>
+
+<h3>Build 2: make the campaign flow part of the product (after the pilot)</h3>
+<p class="muted">Each item replaces a manual pilot step. Build only the ones the pilot shows are painful.</p>
+<table>
+  <tr><th></th><th>What</th><th>Where</th><th>Replaces</th></tr>
+  <tr><td class="n">10</td><td><strong>Brand onboarding asks "Do you sell on TikTok Shop?"</strong> and stores the shop link.<span class="why">Why: matching and Tony's follow-ups can start from it.</span></td><td class="w">Brand onboarding, organization settings</td><td class="s">0c</td></tr>
+  <tr><td class="n">11</td><td><strong>Campaign setup: TikTok Shop switch.</strong> Choice of "TikTok Shop creators only" or "prioritize them." A Shop link per product and the commission rate.<span class="why">Why: brands asked Tony for "prioritize" (Dec 10); his slide says "only." Offer both.</span></td><td class="w">Brand Portal campaign setup. Campaign products already carry a storefront link and a metadata field.</td><td class="s">5</td></tr>
+  <tr><td class="n">12</td><td><strong>TikTok Shop mark on creator cards</strong> the brand approves.<span class="why">Why: the brand sees what it asked for without asking Katie.</span></td><td class="w">Brand Portal creator cards</td><td class="s">new</td></tr>
+  <tr><td class="n">13</td><td><strong>Creator task: "Add the product to your showcase,"</strong> with the Shop link and a confirm, before the order ships.<span class="why">Why: product-level restrictions exist. Catch them before the gift leaves.</span></td><td class="w">Creator portal, mobile app</td><td class="s">6</td></tr>
+  <tr><td class="n">14</td><td><strong>TikTok Shop step in the brief and the post checklist.</strong><span class="why">Why: creators told us TikTok Shop briefs are incomplete. A full brief is our edge.</span></td><td class="w">Brief template, post requirements</td><td class="s">7</td></tr>
+  <tr><td class="n">15</td><td><strong>Automatic "product tagged" check</strong> on the live post.<span class="why">Why: JoinBrands does this and holds payment on it. We already store commerce data per scraped TikTok post, untested for this use.</span></td><td class="w">Post finder, content review</td><td class="s">8</td></tr>
+  <tr><td class="n">16</td><td><strong>Verify creators without asking</strong>: showcase lookup by handle.<span class="why">Why: Logan's Dec 2 ask. Turns "said yes" into "verified" at scale.</span></td><td class="w">Scraper, admin</td><td class="s">3, manual verify</td></tr>
+</table>
+
+<h3>Not building now</h3>
+<ul>
+  <li><strong>A TikTok Shop connection or API integration.</strong> Needs TikTok developer onboarding and app review. Months, and the pilot does not need it.</li>
+  <li><strong>Sales and GMV reporting in the portal.</strong> Depends on that integration. The brand has it in Seller Center.</li>
+  <li><strong>Samples through TikTok.</strong> We keep shipping through Shopify.</li>
+  <li><strong>Managed TikTok Shop operations</strong> (sourcing, outreach, review for a brand's own affiliate program). Tony's Dec 2 seed. A different product from the campaign add-on.</li>
+</ul>
+
+<h3>Decisions needed before this goes to Nisarg</h3>
+<p class="muted">Handoffs carry decided items only, so these come first.</p>
+<table>
+  <tr><th>Decision</th><th>My recommendation</th><th>Who decides</th></tr>
+  <tr><td>Final wording of the question, and whether "Not sure" is an option</td><td>Keep "Not sure." It tells us who to follow up with, and many small creators will not know.</td><td class="w">Tony</td></tr>
+  <tr><td>Does the question ship alone or inside the "finish your profile" step with birthday?</td><td>Together. One prompt to existing creators instead of two.</td><td class="w">Julia, Tony</td></tr>
+  <tr><td>"Only" TikTok Shop creators, or "prioritize"?</td><td>Sell "prioritize" until we have the count. Move to "only" once a vertical can fill 25.</td><td class="w">Tony</td></tr>
+  <tr><td>Is the PMD pilot run by hand before Build 2?</td><td>Yes.</td><td class="w">Tony, Katie</td></tr>
+  <tr><td>Gifted plus commission only, or is a flat fee needed for TikTok Shop creators?</td><td>Start with gift plus the brand's normal commission. Watch the accept rate in the pilot.</td><td class="w">Tony</td></tr>
+</table>
+
+</section>
+
+<section class="panel" id="panel-competitors" hidden>
+
+<h2>Competitors that do it</h2>
+<p>Read from each company's own site and help center on Dec 14, 2026, plus our earlier pricing research. These are advertised capabilities. None were tested hands-on, and none of the results claims are verified.</p>
+
+<div class="box">
+  <strong>Two different products share the name "TikTok Shop offering."</strong>
+  <ul style="margin:8px 0 0">
+    <li><strong>Campaigns with a shoppable video.</strong> A creator campaign where the video is tagged to the brand's Shop product. JoinBrands, Insense, Statusphere, Stack Influence. This is Tony's slide.</li>
+    <li><strong>Affiliate operations tools.</strong> Software that finds, messages and tracks thousands of TikTok Shop affiliates. Euka, Superfiliate. This is Tony's Dec 2 "seed," and what EDJY struggles with.</li>
+  </ul>
+</div>
+
+<h3>Campaigns with a shoppable video</h3>
+<table>
+  <tr><th>Who</th><th>How they know a creator is on TikTok Shop</th><th>What the brand does</th><th>Checks and reporting</th><th>Price</th></tr>
+  <tr>
+    <td><strong>JoinBrands</strong><br><span class="muted">Self-serve marketplace. US only for Shop.</span></td>
+    <td>Creator must hold a "TikTok Shop Affiliate Creator" certification on the platform and connect their TikTok Shop account. The connection expires after a year.</td>
+    <td>Connects its TikTok Shop, picks one product, sets a price per job, chooses manual or automatic approval, and how product is delivered (ship, or creator buys and is reimbursed).</td>
+    <td>Checks with TikTok that each published video tags a campaign product, retrying for up to 4 days. Creator is paid after a 14-day window and that check. Shop stats sync into the campaign.</td>
+    <td>$50 minimum per job. Platform fee 8 to 15% by plan, plus card processing.</td>
+  </tr>
+  <tr>
+    <td><strong>Insense</strong><br><span class="muted">Self-serve with a managed option.</span></td>
+    <td>A filter for creators enrolled in TikTok Shop, described as pre-vetted. How it is verified is not stated.</td>
+    <td>Picks the TikTok Shop strategy in campaign setup and sets the commission in the brief. Creators apply, usually in 1 to 2 days.</td>
+    <td>Says it gives visibility into sales. Creators can provide Spark Ads codes.</td>
+    <td>Subscription from about $400 a month. Suggested creator pay: flat fee from $30 to $50 plus commission, with 15% as TikTok's suggested start.</td>
+  </tr>
+  <tr>
+    <td><strong>Statusphere</strong><br><span class="muted">Fully managed, micro creators. Closest to us.</span></td>
+    <td>Not stated. Their own blog tells brands to check a creator's profile for Shop features.</td>
+    <td>Turns on a switch that requires creators to link to products in the Shop.</td>
+    <td>Guaranteed posts. Method not stated. No sales reporting described.</td>
+    <td>Custom, from $10K (Cara's Dec 11 call prep).</td>
+  </tr>
+  <tr>
+    <td><strong>Stack Influence</strong><br><span class="muted">Managed, gifted first, creators buy and are reimbursed.</span></td>
+    <td>Not stated.</td>
+    <td>Runs a normal product-only campaign first. Afterwards invites its favorite creators into its TikTok Shop affiliate program and sets commissions there.</td>
+    <td>Posts tracked in their dashboard. Sales tracked in TikTok's own affiliate system.</td>
+    <td>Not stated for Shop.</td>
+  </tr>
+  <tr>
+    <td><strong>minisocial</strong></td>
+    <td colspan="3">Lists TikTok Shop as an included capability on the homepage. No detail on how it works.</td>
+    <td>From $3,000 for 10 creators.</td>
+  </tr>
+</table>
+
+<h3>Affiliate operations tools</h3>
+<table>
+  <tr><th>Who</th><th>What it does</th><th>Price</th><th>TikTok relationship they claim</th></tr>
+  <tr><td><strong>Euka</strong></td><td>Finds creators from an index of 4M+ TikTok Shop creators using their selling history. Automates outreach, samples and campaigns. Reports GMV. EDJY uses it and finds it overwhelming: the same creators keep surfacing and every video still needs a manual review.</td><td>From about $199 a month per third-party listings. Not confirmed.</td><td>Says TikTok Shop ranks it a top partner.</td></tr>
+  <tr><td><strong>Superfiliate</strong></td><td>Spots which of a brand's existing ambassadors are active on TikTok Shop and invites them into the brand's Shop collaborations. Says reporting is still being built with TikTok.</td><td>A $999 listing, not confirmed.</td><td>Says it is a TikTok Shop beta partner.</td></tr>
+</table>
+<p class="muted">Also seen: Trybe lists TikTok Shop as an ad integration (Cara's Dec 14 recap), which is about running ads, not creator campaigns. Insense shows a TikTok Shop partner badge. Statusphere shows a partner logo with no written claim.</p>
+
+<h3>What this means for us</h3>
+<div class="cols">
+  <div class="box"><h4>Asking creators puts us level with most of them</h4>Only JoinBrands describes real verification (certification plus account connection). Insense, Statusphere and Stack Influence do not say how they know. A self-reported answer with a proof link is a fair v1.</div>
+  <div class="box"><h4>The feature worth copying is the tag check</h4>JoinBrands confirms the product is tagged on the live video and holds payment until it is. That is the one thing a brand cannot easily check across 50 creators. It is item 15 on the Product work tab.</div>
+  <div class="box"><h4>Stack Influence's model needs no build at all</h4>Gift first, then the brand invites the creators it liked into its own TikTok Shop affiliate program. We could say this on a call today, and it fits how our campaigns already run.</div>
+  <div class="box"><h4>Nobody pairs fully managed with a low price</h4>The managed option that does Shop starts at $10K. The cheap ones are self-serve, where the brand does the sourcing and reviewing that EDJY complained about. That gap is our pitch.</div>
+  <div class="box"><h4>TikTok Shop creators may expect cash</h4>Insense suggests a $30 to $50 flat fee plus about 15% commission. JoinBrands has a $50 floor. Whether our creators accept a gift plus commission is the main thing the pilot has to answer.</div>
+  <div class="box"><h4>Do not claim a partnership</h4>Insense, Superfiliate and Euka all show a TikTok relationship. We have none, and brands who know the space will ask.</div>
+</div>
+
+<h3>Sources</h3>
+<ul class="muted">
+  <li>JoinBrands: <a href="https://help.joinbrands.com/en/articles/15171142-brands-tiktok-shop-campaigns-and-jobs">brand guide</a>, <a href="https://help.joinbrands.com/en/articles/12886719-creators-how-to-do-tiktok-shop-jobs">creator guide</a>, <a href="https://joinbrands.com/pricing/">pricing</a></li>
+  <li>Insense: <a href="https://insense.pro/use-case/tiktok-shop">TikTok Shop page</a>, <a href="https://help.insense.pro/5017">help 5017</a>, <a href="https://help.insense.pro/5181">help 5181</a>, <a href="https://insense.pro/en/pricing/">pricing</a></li>
+  <li>Statusphere: <a href="https://brands.joinstatus.com/find-tiktok-shop-affiliates">find TikTok Shop affiliates</a> (Oct 2024), <a href="https://www.joinstatus.com/tiktok-influencer-marketing-platform">TikTok platform page</a></li>
+  <li>Stack Influence: <a href="https://stackinfluence.com/marketplace-solutions/tiktok">TikTok Shop solutions</a></li>
+  <li>Euka: <a href="https://euka.ai/">euka.ai</a>. Superfiliate: <a href="https://www.superfiliate.com/tiktok-shop">TikTok Shop page</a>. minisocial: <a href="https://www.minisocial.com/">homepage</a></li>
+  <li>EDJY's experience with Euka is from Benny's Dec 2 recap of Tony's call. It is one brand's view.</li>
+</ul>
+
+</section>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.tabs button');
+  function show(name){
+    if(!document.getElementById('panel-'+name)) name='playbook';
+    tabs.forEach(function(b){ b.setAttribute('aria-selected', b.dataset.tab===name ? 'true':'false'); });
+    document.querySelectorAll('.panel').forEach(function(p){ p.hidden = p.id !== 'panel-'+name; });
+  }
+  tabs.forEach(function(b){ b.addEventListener('click', function(){ history.replaceState(null,'','#'+b.dataset.tab); show(b.dataset.tab); window.scrollTo(0,0); }); });
+  var h = location.hash.replace('#','');
+  if(h==='product'||h==='competitors') show(h);
+})();
+</script>
+
+</main>
+</body>
+</html>
