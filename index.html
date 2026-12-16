@@ -108,6 +108,25 @@
   .ph-row { display:flex; align-items:center; justify-content:space-between; background:#fff; border:1px solid #e3e3e3; border-radius:12px; padding:12px; margin-top:-8px; }
   .ph-row strong { display:block; font:600 14px Inter,sans-serif; } .ph-row span { display:block; font:400 14px Inter,sans-serif; color:#a5a5a5; margin-top:4px; }
   .ph-row .sw { width:44px; height:26px; border-radius:20px; background:#7a5cfa; position:relative; flex:none; } .ph-row .sw::after { content:""; position:absolute; right:3px; top:3px; width:20px; height:20px; border-radius:50%; background:#fff; }
+  .ph-check { display:flex; gap:12px; align-items:flex-start; background:#fff; border:1px solid #e3e3e3; border-radius:12px; padding:12px; }
+  .ph-check .c { flex:none; width:24px; height:24px; border-radius:6px; border:1px solid #c6c6c6; background:#fff; }
+  .ph-check.on .c { border-color:#7a5cfa; background:#7a5cfa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.3 12.5l3.4 3.4 8-8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/24px no-repeat; }
+  .ph-check strong { display:block; font:600 14px Inter,sans-serif; } .ph-check span { display:block; font:400 14px/18px Inter,sans-serif; color:#a5a5a5; margin-top:4px; }
+  .ph[data-live] .ph-check { cursor:pointer; }
+  .ph-steps-h { font:600 14px/20px Inter,sans-serif; }
+  .ph-strip { display:flex; gap:8px; } .ph-strip > div { flex:1; background:#fff; border:1px solid #e3e3e3; border-radius:12px; padding:8px 6px; text-align:center; }
+  .ph-strip svg { width:60px; height:80px; display:block; margin:0 auto 6px; } .ph-strip p { font:400 12px/15px Inter,sans-serif; color:#1c1c1c; } .ph-strip b { font-weight:700; }
+  .ph-alert u { color:#1c1c1c; font-weight:600; }
+  .mail { border:1px solid #d9dce1; border-radius:8px; background:#fff; font:400 15px/22px -apple-system,"Segoe UI",Inter,sans-serif; color:#1c1c1c; overflow:hidden; }
+  .mail p { margin:0 0 12px; } .mail-h { background:#f6f7f9; border-bottom:1px solid #e3e3e3; padding:12px 18px; font-size:13px; } .mail-h p { margin:0; } .mail-h b { display:inline-block; width:62px; color:#717171; font-weight:500; }
+  .mail-b { padding:20px 22px 10px; } .mail-b a { color:#5b3fd6; text-decoration:underline; }
+  .mail-step { display:flex; gap:16px; align-items:center; margin:0 0 14px; } .mail-step svg { width:78px; height:104px; flex:none; }
+  .mail-step strong { display:block; font-weight:600; } .mail-step span { display:block; color:#555; font-size:14px; line-height:20px; margin-top:2px; }
+  .ph-dim { position:absolute; inset:0; background:#0006; }
+  .ph-sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:24px 24px 0 0; padding:10px 16px 28px; display:flex; flex-direction:column; gap:12px; }
+  .ph-sheet .grab { width:36px; height:4px; border-radius:4px; background:#d9d9d9; align-self:center; margin-bottom:6px; }
+  .ph-vstep { display:flex; gap:14px; align-items:center; } .ph-vstep svg { width:84px; height:112px; flex:none; }
+  .ph-vstep strong { display:block; font:600 15px/20px Inter,sans-serif; } .ph-vstep span { display:block; font:400 14px/18px Inter,sans-serif; color:#717171; margin-top:4px; }
   .ph-inline { background:#fff; border:1px solid #e3e3e3; border-radius:12px; padding:12px; margin-top:-8px; display:flex; flex-direction:column; }
   .ph-inline label { font:600 14px/20px Inter,sans-serif; display:block; } .ph-inline .ph-help { margin:2px 0 10px !important; }
   .ph-inline .ph-input { margin-bottom:0 !important; margin-top:6px; }
@@ -123,7 +142,7 @@
 <main>
 
 <h1>TikTok Shop playbook</h1>
-<p class="sub">Draft 4, Dec 14, 2026. For Tony's ask in #proj-brand-portal: answer "Does this work with TikTok Shop?" with "yes, and it's on this slide."</p>
+<p class="sub">Draft 5, Dec 16, 2026. For Tony's ask in #proj-brand-portal: answer "Does this work with TikTok Shop?" with "yes, and it's on this slide."</p>
 
 <div class="box">
   <strong>Where this stands.</strong> The sales answer and the campaign flow below are drafted and ready for review. They rest on one thing we do not have yet: a list of which creators are approved for TikTok Shop. Today the portal has no such field, so point 1 on the slide becomes true the day the question ships and creators answer it. Tony has told PMD this lands in January.
@@ -352,7 +371,7 @@
 <p class="muted">This is what Tony told PMD is launching in January.</p>
 <table>
   <tr><th></th><th>What</th><th>Where</th><th>Status</th></tr>
-  <tr><td class="n">1</td><td><strong>TikTok Shop question in creator onboarding</strong>, on its own screen with the socials screens. Ships with birthday, which is a separate screen. Yes / No / Not sure, plus an optional link to a video with a product tagged. Only shown to creators with a TikTok account.<span class="why">Why: every new creator answers once, so the list stays current without outreach.</span></td><td class="w">Creator portal, mobile app, creator profile API</td><td class="s"><span class="tag agreed">Agreed</span><br>Tony Dec 11</td></tr>
+  <tr><td class="n">1</td><td><strong>TikTok Shop question in creator onboarding</strong>, on its own screen with the socials screens. Ships with birthday, which is a separate screen. Under No, a tick box to get a tutorial on getting approved; under Not sure, a 3-step check with pictures. Yes / No / Not sure, plus an optional link to a video with a product tagged. Only shown to creators with a TikTok account.<span class="why">Why: every new creator answers once, so the list stays current without outreach.</span></td><td class="w">Creator portal, mobile app, creator profile API</td><td class="s"><span class="tag agreed">Agreed</span><br>Tony Dec 11</td></tr>
   <tr><td class="n">2</td><td><strong>"Finish your profile" step for creators already in the portal.</strong> One screen per missing question: TikTok Shop and birthday now, more later. Reached from a portal prompt and from an SMS or email link. Also editable in settings.<span class="why">Why: Tony expects "more and more of these things we need older creators to add." Build the container once.</span></td><td class="w">Creator portal, mobile app, Notification Studio</td><td class="s"><span class="tag agreed">Agreed</span> in principle<br>Tony Dec 11</td></tr>
   <tr><td class="n">3</td><td><strong>TikTok Shop filter and column in admin and matching.</strong> Two states kept apart: "said yes" and "verified." An admin can mark a creator verified. Benny can read both.<span class="why">Why: Logan has to match on it, and a creator's yes is not proof.</span></td><td class="w">Admin creator list, matching tool</td><td class="s"><span class="tag proposed">Proposed</span></td></tr>
   <tr><td class="n">4</td><td><strong>Fix or retire <code>is_commerce_user</code>.</strong> It is true whenever the scraper returns a commerce object, whatever its value.<span class="why">Why: someone will filter on it and trust it.</span></td><td class="w">Backend, TikTok payload normalizer</td><td class="s"><span class="tag open">Open</span></td></tr>
@@ -486,7 +505,7 @@
 <section class="panel" id="panel-onboarding" hidden>
 
 <h2>Onboarding steps: TikTok Shop and birthday</h2>
-<p><span class="tag proposed">Proposed</span> Julia, Dec 14. Two separate screens. TikTok Shop sits with the socials screens; birthday is on its own. Drawn to match the two live Figma sections in Design Labs: "Add socials and stats screenshots" and "Onboarding Creator Preferences." Same inputs, radio card, info card, title style and Next button. Wording not yet reviewed by Tony.</p>
+<p><span class="tag agreed">Decided</span> Julia, Dec 16: TikTok Shop is its own screen in the socials group (option A), with a tutorial tick box under No and a step-by-step check with pictures under Not sure. <span class="tag proposed">Proposed</span> everything else. Two separate screens. TikTok Shop sits with the socials screens; birthday is on its own. Drawn to match the two live Figma sections in Design Labs: "Add socials and stats screenshots" and "Onboarding Creator Preferences." Same inputs, radio card, info card, title style and Next button. Wording not yet reviewed by Tony.</p>
 <p class="muted"><span class="tag agreed">Agreed</span> Tony, Dec 11 and Dec 14: the two questions ship together. That is about the release, not the screen, so they can sit on different screens.</p>
 
 <h3>Where they sit</h3>
@@ -495,8 +514,8 @@
 </div>
 <p class="muted">TikTok Shop closes the socials group: handles, stats, then what the TikTok account can do. It is skipped when no TikTok handle was added. Birthday is a fact about the person, not the account, so it gets its own screen before the preference screens.</p>
 
-<h3>TikTok Shop, option A: its own screen in the socials group (recommended)</h3>
-<p class="muted">The first phone is live: pick an answer, watch Next turn on.</p>
+<h3>TikTok Shop: its own screen in the socials group</h3>
+<p class="muted"><span class="tag agreed">Decided</span> Julia, Dec 16. The first phone is live: try all three answers.</p>
 
 <div class="frames">
 
@@ -520,8 +539,13 @@
             <div class="ph-input sm"><input placeholder="tiktok.com/@you/video/..."></div>
             <p class="ph-help">Optional. It helps brands on TikTok Shop find you faster.</p>
           </div>
+          <div class="ph-reveal no" hidden>
+            <div class="ph-check"><b class="c"></b><div><strong>Send me a tutorial on getting approved</strong><span>A short step-by-step guide. No pressure to do it.</span></div></div>
+          </div>
           <div class="ph-reveal unsure" hidden>
-            <div class="ph-alert"><img class="inf" src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSIwIDAgMjAgMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJTb2xpZCAyMHB4L0luZm8gIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTIuMDAxODMgMTBDMi4wMDE4MyA1LjU4Mjc0IDUuNTgyNzQgMi4wMDE4MyAxMCAyLjAwMTgzQzE0LjQxNzMgMi4wMDE4MyAxNy45OTgyIDUuNTgyNzQgMTcuOTk4MiAxMEMxNy45OTgyIDE0LjQxNzMgMTQuNDE3MyAxNy45OTgyIDEwIDE3Ljk5ODJDNS41ODI3NCAxNy45OTgyIDIuMDAxODMgMTQuNDE3MyAyLjAwMTgzIDEwWk0xMC43NDk4IDguNDMyNlYxMy45MTc1SDkuMjQ5NzhWOC40MzI2SDEwLjc0OThaTTEwLjc0OTggNy4yNTcyN1Y2LjA4MTkzSDkuMjQ5NzhWNy4yNTcyN0gxMC43NDk4WiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiMxQzFDMUMiLz4KPGcgaWQ9IlZlY3Rvcl8yIiBvcGFjaXR5PSIwIj4KPC9nPgo8L2c+Cjwvc3ZnPgo=" alt=""><p>Start a new TikTok post and tap Add link. If you see Products, you're approved. You can update this later in Settings.</p></div>
+            <p class="ph-steps-h">Check in 3 taps</p>
+            <div class="ph-strip"><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="9" y="10" width="54" height="58" rx="5" fill="#f1f1f1"/><line x1="1" y1="76" x2="71" y2="76" stroke="#e3e3e3"/><circle cx="12" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="24" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="48" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="60" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="36" cy="85" r="9.5" fill="none" stroke="#7a5cfa" stroke-width="1.5"/><rect x="29" y="80" width="14" height="10" rx="3" fill="#1c1c1c"/><path d="M36 82.500v5M33.500 85h5" stroke="#fff" stroke-width="1.300" stroke-linecap="round"/></svg><p><b>1.</b> Tap + to start a post</p></div><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="8" y="9" width="16" height="20" rx="3" fill="#f1f1f1"/><rect x="28" y="12" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="28" y="19" width="24" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="38" width="40" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="47" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="57.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Add link</text><path d="M59 51.500l3 3-3 3" fill="none" stroke="#1c1c1c" stroke-width="1.200" stroke-linecap="round"/><rect x="8" y="70" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="80" width="44" height="3" rx="1.500" fill="#e3e3e3"/></svg><p><b>2.</b> Tap Add link</p></div><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><text x="36" y="17" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="600" fill="#717171">Add link</text><line x1="1" y1="23" x2="71" y2="23" stroke="#e3e3e3"/><rect x="5" y="30" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="40.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Products</text><rect x="8" y="55" width="38" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="67" width="46" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="79" width="30" height="3" rx="1.500" fill="#e3e3e3"/></svg><p><b>3.</b> Look for Products</p></div></div>
+            <p class="ph-help">See Products? Pick Yes. Don't see it? Pick No.</p>
           </div>
         </div>
       </div>
@@ -556,7 +580,31 @@
     <p class="note">Yes opens one optional field. A pasted link is what lets our team mark the creator "verified" instead of "said yes."</p>
   </figure>
   <figure>
-    <figcaption>A3. Not sure</figcaption>
+    <figcaption>A3. No, tutorial box ticked <em>new</em></figcaption>
+    <div class="ph">
+      <div class="ph-status"><span>9:41</span><svg width="66" height="12" viewBox="0 0 66 12" fill="#000"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.2c2.3 0 4.4.9 6 2.4l-1.2 1.3a6.9 6.9 0 0 0-9.6 0L25 4.6a8.7 8.7 0 0 1 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l-1.2 1.3a3.6 3.6 0 0 0-5 0l-1.2-1.3c1-.9 2.3-1.4 3.7-1.4zm0 3.2c.6 0 1.100.2 1.5.6L31 11l-1.5-1.7c.4-.4.9-.6 1.5-.6z"/><rect x="42.5" y=".5" width="20" height="11" rx="3.3" fill="none" stroke="#000" opacity=".35"/><rect x="44" y="2" width="17" height="8" rx="2"/><rect x="63.5" y="4" width="1.5" height="4" rx=".7" opacity=".4"/></svg></div><div class="ph-head"><img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiB2aWV3Qm94PSIwIDAgMTYgMTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJJY29ucyAxNnB4L0NoZXZyb24gbGVmdCAgIj4KPHBhdGggaWQ9IlVuaW9uIiBkPSJNNC44NTUxIDkuMjM0MTFDNC4xNzY1MSA4LjU1MTYxIDQuMTc2NjkgNy40NDg5NSA0Ljg1NTEgNi43NjYzNEwxMC41OTA1IDAuOTk3Nzg0TDExLjEyMjcgMS41MjcwOEwxMS42NTM5IDIuMDU2MzhMNS45MTk1NSA3LjgyMzk2QzUuODIyNTkgNy45MjE0NyA1LjgyMjU5IDguMDc4OTggNS45MTk1NSA4LjE3NjQ5TDExLjY1MzkgMTMuOTQ0MUwxMS4xMjI3IDE0LjQ3MjRMMTAuNTkwNSAxNS4wMDE3TDQuODU1MSA5LjIzNDExWiIgZmlsbD0iIzFDMUMxQyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""><span>Brand Collabs</span><i></i></div>
+      <div class="ph-body">
+        <div class="ph-title">TikTok Shop</div>
+        <p class="ph-sub">Some brands sell on TikTok Shop and look for creators who can tag their products.</p>
+        <div class="ph-q">
+          <label>Are you approved for TikTok Shop?*</label>
+          <p class="ph-help top">That means you can tag products in your TikTok videos and earn commission.</p>
+          <div class="ph-card">
+            <div class="ph-opt"><b class="r"></b><div><strong>Yes</strong><span>I can tag products in my videos</span></div></div>
+            <div class="ph-opt on"><b class="r"></b><div><strong>No</strong><span>I'm not set up for it</span></div></div>
+            <div class="ph-opt"><b class="r"></b><div><strong>Not sure</strong><span>We'll help you check</span></div></div>
+          </div>
+          <div class="ph-reveal">
+            <div class="ph-check on"><b class="c"></b><div><strong>Send me a tutorial on getting approved</strong><span>A short step-by-step guide. No pressure to do it.</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="ph-foot"><button class="ph-btn">Next</button><div class="ph-home"></div></div>
+    </div>
+    <p class="note">No opens one tick box, off by default. Ticking it puts the creator on the list that gets the "how to get approved" guide from Hannah. Next works with or without it.</p>
+  </figure>
+  <figure>
+    <figcaption>A4. Not sure: 3 pictures on the screen <em>new</em></figcaption>
     <div class="ph">
       <div class="ph-status"><span>9:41</span><svg width="66" height="12" viewBox="0 0 66 12" fill="#000"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.2c2.3 0 4.4.9 6 2.4l-1.2 1.3a6.9 6.9 0 0 0-9.6 0L25 4.6a8.7 8.7 0 0 1 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l-1.2 1.3a3.6 3.6 0 0 0-5 0l-1.2-1.3c1-.9 2.3-1.4 3.7-1.4zm0 3.2c.6 0 1.100.2 1.5.6L31 11l-1.5-1.7c.4-.4.9-.6 1.5-.6z"/><rect x="42.5" y=".5" width="20" height="11" rx="3.3" fill="none" stroke="#000" opacity=".35"/><rect x="44" y="2" width="17" height="8" rx="2"/><rect x="63.5" y="4" width="1.5" height="4" rx=".7" opacity=".4"/></svg></div><div class="ph-head"><img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiB2aWV3Qm94PSIwIDAgMTYgMTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJJY29ucyAxNnB4L0NoZXZyb24gbGVmdCAgIj4KPHBhdGggaWQ9IlVuaW9uIiBkPSJNNC44NTUxIDkuMjM0MTFDNC4xNzY1MSA4LjU1MTYxIDQuMTc2NjkgNy40NDg5NSA0Ljg1NTEgNi43NjYzNEwxMC41OTA1IDAuOTk3Nzg0TDExLjEyMjcgMS41MjcwOEwxMS42NTM5IDIuMDU2MzhMNS45MTk1NSA3LjgyMzk2QzUuODIyNTkgNy45MjE0NyA1LjgyMjU5IDguMDc4OTggNS45MTk1NSA4LjE3NjQ5TDExLjY1MzkgMTMuOTQ0MUwxMS4xMjI3IDE0LjQ3MjRMMTAuNTkwNSAxNS4wMDE3TDQuODU1MSA5LjIzNDExWiIgZmlsbD0iIzFDMUMxQyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""><span>Brand Collabs</span><i></i></div>
       <div class="ph-body">
@@ -571,18 +619,86 @@
             <div class="ph-opt on"><b class="r"></b><div><strong>Not sure</strong><span>We'll help you check</span></div></div>
           </div>
           <div class="ph-reveal">
-            <div class="ph-alert"><img class="inf" src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSIwIDAgMjAgMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJTb2xpZCAyMHB4L0luZm8gIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTIuMDAxODMgMTBDMi4wMDE4MyA1LjU4Mjc0IDUuNTgyNzQgMi4wMDE4MyAxMCAyLjAwMTgzQzE0LjQxNzMgMi4wMDE4MyAxNy45OTgyIDUuNTgyNzQgMTcuOTk4MiAxMEMxNy45OTgyIDE0LjQxNzMgMTQuNDE3MyAxNy45OTgyIDEwIDE3Ljk5ODJDNS41ODI3NCAxNy45OTgyIDIuMDAxODMgMTQuNDE3MyAyLjAwMTgzIDEwWk0xMC43NDk4IDguNDMyNlYxMy45MTc1SDkuMjQ5NzhWOC40MzI2SDEwLjc0OThaTTEwLjc0OTggNy4yNTcyN1Y2LjA4MTkzSDkuMjQ5NzhWNy4yNTcyN0gxMC43NDk4WiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiMxQzFDMUMiLz4KPGcgaWQ9IlZlY3Rvcl8yIiBvcGFjaXR5PSIwIj4KPC9nPgo8L2c+Cjwvc3ZnPgo=" alt=""><p>Start a new TikTok post and tap Add link. If you see Products, you're approved. You can update this later in Settings.</p></div>
+            <p class="ph-steps-h">Check in 3 taps</p>
+            <div class="ph-strip"><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="9" y="10" width="54" height="58" rx="5" fill="#f1f1f1"/><line x1="1" y1="76" x2="71" y2="76" stroke="#e3e3e3"/><circle cx="12" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="24" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="48" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="60" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="36" cy="85" r="9.5" fill="none" stroke="#7a5cfa" stroke-width="1.5"/><rect x="29" y="80" width="14" height="10" rx="3" fill="#1c1c1c"/><path d="M36 82.500v5M33.500 85h5" stroke="#fff" stroke-width="1.300" stroke-linecap="round"/></svg><p><b>1.</b> Tap + to start a post</p></div><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="8" y="9" width="16" height="20" rx="3" fill="#f1f1f1"/><rect x="28" y="12" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="28" y="19" width="24" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="38" width="40" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="47" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="57.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Add link</text><path d="M59 51.500l3 3-3 3" fill="none" stroke="#1c1c1c" stroke-width="1.200" stroke-linecap="round"/><rect x="8" y="70" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="80" width="44" height="3" rx="1.500" fill="#e3e3e3"/></svg><p><b>2.</b> Tap Add link</p></div><div><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><text x="36" y="17" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="600" fill="#717171">Add link</text><line x1="1" y1="23" x2="71" y2="23" stroke="#e3e3e3"/><rect x="5" y="30" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="40.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Products</text><rect x="8" y="55" width="38" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="67" width="46" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="79" width="30" height="3" rx="1.500" fill="#e3e3e3"/></svg><p><b>3.</b> Look for Products</p></div></div>
+            <p class="ph-help">See Products? Pick Yes. Don't see it? Pick No.</p>
           </div>
         </div>
       </div>
       <div class="ph-foot"><button class="ph-btn">Next</button><div class="ph-home"></div></div>
     </div>
-    <p class="note">Not sure does not block them. It tells Katie's team who to follow up with. The how-to-check line needs confirming against Sienna's walkthrough before it ships.</p>
+    <p class="note">Three small pictures show where to tap. After checking, the creator changes the answer to Yes or No. Next still works on Not sure, so nobody is stuck.</p>
+  </figure>
+  <figure>
+    <figcaption>A5. Not sure: tip that opens a sheet <em>new</em></figcaption>
+    <div class="ph">
+      <div class="ph-status"><span>9:41</span><svg width="66" height="12" viewBox="0 0 66 12" fill="#000"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.2c2.3 0 4.4.9 6 2.4l-1.2 1.3a6.9 6.9 0 0 0-9.6 0L25 4.6a8.7 8.7 0 0 1 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l-1.2 1.3a3.6 3.6 0 0 0-5 0l-1.2-1.3c1-.9 2.3-1.4 3.7-1.4zm0 3.2c.6 0 1.100.2 1.5.6L31 11l-1.5-1.7c.4-.4.9-.6 1.5-.6z"/><rect x="42.5" y=".5" width="20" height="11" rx="3.3" fill="none" stroke="#000" opacity=".35"/><rect x="44" y="2" width="17" height="8" rx="2"/><rect x="63.5" y="4" width="1.5" height="4" rx=".7" opacity=".4"/></svg></div><div class="ph-head"><img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiB2aWV3Qm94PSIwIDAgMTYgMTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJJY29ucyAxNnB4L0NoZXZyb24gbGVmdCAgIj4KPHBhdGggaWQ9IlVuaW9uIiBkPSJNNC44NTUxIDkuMjM0MTFDNC4xNzY1MSA4LjU1MTYxIDQuMTc2NjkgNy40NDg5NSA0Ljg1NTEgNi43NjYzNEwxMC41OTA1IDAuOTk3Nzg0TDExLjEyMjcgMS41MjcwOEwxMS42NTM5IDIuMDU2MzhMNS45MTk1NSA3LjgyMzk2QzUuODIyNTkgNy45MjE0NyA1LjgyMjU5IDguMDc4OTggNS45MTk1NSA4LjE3NjQ5TDExLjY1MzkgMTMuOTQ0MUwxMS4xMjI3IDE0LjQ3MjRMMTAuNTkwNSAxNS4wMDE3TDQuODU1MSA5LjIzNDExWiIgZmlsbD0iIzFDMUMxQyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""><span>Brand Collabs</span><i></i></div>
+      <div class="ph-body">
+        <div class="ph-title">TikTok Shop</div>
+        <p class="ph-sub">Some brands sell on TikTok Shop and look for creators who can tag their products.</p>
+        <div class="ph-q">
+          <label>Are you approved for TikTok Shop?*</label>
+          <p class="ph-help top">That means you can tag products in your TikTok videos and earn commission.</p>
+          <div class="ph-card">
+            <div class="ph-opt"><b class="r"></b><div><strong>Yes</strong><span>I can tag products in my videos</span></div></div>
+            <div class="ph-opt"><b class="r"></b><div><strong>No</strong><span>I'm not set up for it</span></div></div>
+            <div class="ph-opt on"><b class="r"></b><div><strong>Not sure</strong><span>We'll help you check</span></div></div>
+          </div>
+          <div class="ph-reveal">
+            <div class="ph-alert"><img class="inf" src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSIwIDAgMjAgMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJTb2xpZCAyMHB4L0luZm8gIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTIuMDAxODMgMTBDMi4wMDE4MyA1LjU4Mjc0IDUuNTgyNzQgMi4wMDE4MyAxMCAyLjAwMTgzQzE0LjQxNzMgMi4wMDE4MyAxNy45OTgyIDUuNTgyNzQgMTcuOTk4MiAxMEMxNy45OTgyIDE0LjQxNzMgMTQuNDE3MyAxNy45OTgyIDEwIDE3Ljk5ODJDNS41ODI3NCAxNy45OTgyIDIuMDAxODMgMTQuNDE3MyAyLjAwMTgzIDEwWk0xMC43NDk4IDguNDMyNlYxMy45MTc1SDkuMjQ5NzhWOC40MzI2SDEwLjc0OThaTTEwLjc0OTggNy4yNTcyN1Y2LjA4MTkzSDkuMjQ5NzhWNy4yNTcyN0gxMC43NDk4WiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiMxQzFDMUMiLz4KPGcgaWQ9IlZlY3Rvcl8yIiBvcGFjaXR5PSIwIj4KPC9nPgo8L2c+Cjwvc3ZnPgo=" alt=""><p>It takes 3 taps to check in TikTok. <u>Show me how</u></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="ph-foot"><button class="ph-btn">Next</button><div class="ph-home"></div></div>
+    </div>
+    <p class="note">The other way to do it: the screen stays short and "Show me how" opens the sheet in A6.</p>
+  </figure>
+  <figure>
+    <figcaption>A6. The "How to check" sheet <em>new</em></figcaption>
+    <div class="ph">
+      <div class="ph-status"><span>9:41</span><svg width="66" height="12" viewBox="0 0 66 12" fill="#000"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.2c2.3 0 4.4.9 6 2.4l-1.2 1.3a6.9 6.9 0 0 0-9.6 0L25 4.6a8.7 8.7 0 0 1 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l-1.2 1.3a3.6 3.6 0 0 0-5 0l-1.2-1.3c1-.9 2.3-1.4 3.7-1.4zm0 3.2c.6 0 1.100.2 1.5.6L31 11l-1.5-1.7c.4-.4.9-.6 1.5-.6z"/><rect x="42.5" y=".5" width="20" height="11" rx="3.3" fill="none" stroke="#000" opacity=".35"/><rect x="44" y="2" width="17" height="8" rx="2"/><rect x="63.5" y="4" width="1.5" height="4" rx=".7" opacity=".4"/></svg></div><div class="ph-head"><img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiB2aWV3Qm94PSIwIDAgMTYgMTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJJY29ucyAxNnB4L0NoZXZyb24gbGVmdCAgIj4KPHBhdGggaWQ9IlVuaW9uIiBkPSJNNC44NTUxIDkuMjM0MTFDNC4xNzY1MSA4LjU1MTYxIDQuMTc2NjkgNy40NDg5NSA0Ljg1NTEgNi43NjYzNEwxMC41OTA1IDAuOTk3Nzg0TDExLjEyMjcgMS41MjcwOEwxMS42NTM5IDIuMDU2MzhMNS45MTk1NSA3LjgyMzk2QzUuODIyNTkgNy45MjE0NyA1LjgyMjU5IDguMDc4OTggNS45MTk1NSA4LjE3NjQ5TDExLjY1MzkgMTMuOTQ0MUwxMS4xMjI3IDE0LjQ3MjRMMTAuNTkwNSAxNS4wMDE3TDQuODU1MSA5LjIzNDExWiIgZmlsbD0iIzFDMUMxQyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""><span>Brand Collabs</span><i></i></div>
+      <div class="ph-body">
+        <div class="ph-title">TikTok Shop</div>
+        <p class="ph-sub">Some brands sell on TikTok Shop and look for creators who can tag their products.</p>
+        <div class="ph-q">
+          <label>Are you approved for TikTok Shop?*</label>
+          <p class="ph-help top">That means you can tag products in your TikTok videos and earn commission.</p>
+          <div class="ph-card">
+            <div class="ph-opt"><b class="r"></b><div><strong>Yes</strong><span>I can tag products in my videos</span></div></div>
+            <div class="ph-opt"><b class="r"></b><div><strong>No</strong><span>I'm not set up for it</span></div></div>
+            <div class="ph-opt on"><b class="r"></b><div><strong>Not sure</strong><span>We'll help you check</span></div></div>
+          </div>
+          <div class="ph-reveal">
+            <div class="ph-alert"><img class="inf" src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSIwIDAgMjAgMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJTb2xpZCAyMHB4L0luZm8gIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTIuMDAxODMgMTBDMi4wMDE4MyA1LjU4Mjc0IDUuNTgyNzQgMi4wMDE4MyAxMCAyLjAwMTgzQzE0LjQxNzMgMi4wMDE4MyAxNy45OTgyIDUuNTgyNzQgMTcuOTk4MiAxMEMxNy45OTgyIDE0LjQxNzMgMTQuNDE3MyAxNy45OTgyIDEwIDE3Ljk5ODJDNS41ODI3NCAxNy45OTgyIDIuMDAxODMgMTQuNDE3MyAyLjAwMTgzIDEwWk0xMC43NDk4IDguNDMyNlYxMy45MTc1SDkuMjQ5NzhWOC40MzI2SDEwLjc0OThaTTEwLjc0OTggNy4yNTcyN1Y2LjA4MTkzSDkuMjQ5NzhWNy4yNTcyN0gxMC43NDk4WiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9IiMxQzFDMUMiLz4KPGcgaWQ9IlZlY3Rvcl8yIiBvcGFjaXR5PSIwIj4KPC9nPgo8L2c+Cjwvc3ZnPgo=" alt=""><p>It takes 3 taps to check in TikTok. <u>Show me how</u></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="ph-foot"><button class="ph-btn">Next</button><div class="ph-home"></div></div><div class="ph-dim"></div><div class="ph-sheet"><i class="grab"></i><div class="ph-h5" style="margin-bottom:4px">How to check</div><div class="ph-vstep"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="9" y="10" width="54" height="58" rx="5" fill="#f1f1f1"/><line x1="1" y1="76" x2="71" y2="76" stroke="#e3e3e3"/><circle cx="12" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="24" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="48" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="60" cy="85" r="2.5" fill="#c6c6c6"/><circle cx="36" cy="85" r="9.5" fill="none" stroke="#7a5cfa" stroke-width="1.5"/><rect x="29" y="80" width="14" height="10" rx="3" fill="#1c1c1c"/><path d="M36 82.500v5M33.500 85h5" stroke="#fff" stroke-width="1.300" stroke-linecap="round"/></svg><div><strong>1. Tap + to start a post</strong><span>Open TikTok and tap +. Pick any video. You won't post it.</span></div></div><div class="ph-vstep"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="8" y="9" width="16" height="20" rx="3" fill="#f1f1f1"/><rect x="28" y="12" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="28" y="19" width="24" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="38" width="40" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="47" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="57.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Add link</text><path d="M59 51.500l3 3-3 3" fill="none" stroke="#1c1c1c" stroke-width="1.200" stroke-linecap="round"/><rect x="8" y="70" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="80" width="44" height="3" rx="1.500" fill="#e3e3e3"/></svg><div><strong>2. Tap Add link</strong><span>Tap Next to reach the Post screen, then tap Add link.</span></div></div><div class="ph-vstep"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><text x="36" y="17" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="600" fill="#717171">Add link</text><line x1="1" y1="23" x2="71" y2="23" stroke="#e3e3e3"/><rect x="5" y="30" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="10" y="40.500" font-family="Inter,Arial,sans-serif" font-size="7.500" font-weight="700" fill="#1c1c1c">Products</text><rect x="8" y="55" width="38" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="67" width="46" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="79" width="30" height="3" rx="1.500" fill="#e3e3e3"/></svg><div><strong>3. Look for Products</strong><span>If Products is on the list, you're approved.</span></div></div><p class="ph-help" style="margin:4px 0 12px !important">See Products? Pick Yes. Don't see it? Pick No.</p><button class="ph-btn">Got it</button></div>
+    </div>
+    <p class="note">Bigger pictures and one line per step. I would start with A4 (nothing to open) and move to the sheet only if the pictures prove too small on a real phone.</p>
   </figure>
 
 </div>
+<p class="muted">The pictures are simple drawings so nothing here imitates TikTok's screens. For the build, swap in real screenshots from a creator account. The steps follow TikTok's own help article (Post screen, Add link, Products); confirm them on a real approved account before shipping.</p>
 
-<h3>TikTok Shop, option B: on the Add socials screen itself</h3>
+<h3>The tutorial for creators who tick the box</h3>
+<p><span class="tag proposed">Proposed</span> Julia, Dec 16. Zero-engineering first version: Katie's team sends the email by hand to everyone who ticked the box. Automating it comes later.</p>
+<div class="frames">
+  <figure style="width:560px;max-width:100%">
+    <figcaption>Email from Hannah</figcaption>
+    <div class="mail"><div class="mail-h"><p><b>From</b> Hannah at Benable</p><p><b>To</b> Heather</p><p><b>Subject</b> How to get approved for TikTok Shop</p></div><div class="mail-b"><p>Hi Heather,</p><p>You asked how to get approved for TikTok Shop. It all happens inside the TikTok app, in four taps.</p><div class="mail-step"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><circle cx="36" cy="20" r="9" fill="#e3e3e3"/><rect x="22" y="34" width="28" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="44" width="56" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="56" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="36" y="66" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="700" fill="#1c1c1c">TikTok Studio</text><rect x="8" y="82" width="40" height="3" rx="1.500" fill="#e3e3e3"/></svg><div><strong>1. Open TikTok Studio</strong><span>Go to your profile in the TikTok app and tap TikTok Studio.</span></div></div><div class="mail-step"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="8" y="12" width="30" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="24" width="50" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="36" width="42" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="47" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="36" y="57" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="700" fill="#1c1c1c">Monetization</text><rect x="8" y="74" width="46" height="3" rx="1.500" fill="#e3e3e3"/></svg><div><strong>2. Tap Monetization</strong><span>It's in the Tools list.</span></div></div><div class="mail-step"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="8" y="12" width="34" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="24" width="50" height="3" rx="1.500" fill="#e3e3e3"/><rect x="5" y="35" width="62" height="15" rx="5" fill="#f3efff" stroke="#7a5cfa" stroke-width="1.500"/><text x="36" y="45" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="5" font-weight="700" fill="#1c1c1c">TikTok Shop for Creator</text><rect x="8" y="62" width="44" height="3" rx="1.500" fill="#e3e3e3"/><rect x="8" y="74" width="36" height="3" rx="1.500" fill="#e3e3e3"/></svg><div><strong>3. Tap TikTok Shop for Creator</strong><span>If you don't see it, your account isn't eligible yet. TikTok decides that, and it can change as your account grows.</span></div></div><div class="mail-step"><svg viewBox="0 0 72 96" aria-hidden="true"><rect x="1" y="1" width="70" height="94" rx="9" fill="#fff" stroke="#c6c6c6"/><rect x="24" y="12" width="24" height="26" rx="5" fill="#e3e3e3"/><rect x="14" y="46" width="44" height="3" rx="1.500" fill="#e3e3e3"/><rect x="20" y="54" width="32" height="3" rx="1.500" fill="#e3e3e3"/><rect x="6" y="70" width="60" height="16" rx="6" fill="none" stroke="#7a5cfa" stroke-width="1.500"/><rect x="9" y="73" width="54" height="10" rx="4" fill="#1c1c1c"/><text x="36" y="80.500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.500" font-weight="700" fill="#fff">Join now</text></svg><div><strong>4. Tap Join now</strong><span>Follow TikTok's steps. TikTok checks your account while you sign up.</span></div></div><p>Once TikTok approves you, <a>update your TikTok Shop answer here</a> so we can match you with brands that sell on TikTok Shop.</p><p>Any questions, just reply to this email.</p><p>Hannah</p></div></div>
+    <p class="note">Links, not buttons, as in Hannah's other emails. The four steps match the TikTok Studio path: TikTok Studio, Monetization, TikTok Shop for Creator, Join now. The pictures are simple drawings; swap in real screenshots for the send.</p>
+  </figure>
+  <figure class="txt" style="width:340px">
+    <figcaption>Text version</figcaption>
+    <div class="box" style="margin:0"><p style="margin:0">Hi Heather, it's Hannah from Benable! Here's how to get approved for TikTok Shop: open TikTok Studio from your profile, tap Monetization, tap TikTok Shop for Creator, then Join now. I emailed you the steps with pictures too.</p></div>
+    <p class="note">For creators we reach by text first.</p>
+  </figure>
+</div>
+<p class="muted">Before sending: walk the four steps on a real creator account. The email leaves out follower and age rules on purpose, because sources disagree (1,000 vs 5,000 followers) and TikTok checks eligibility itself at signup. <span class="tag open">Open</span></p>
+
+<h3>Not chosen: TikTok Shop on the Add socials screen itself</h3>
+<p class="muted">Kept for reference. Julia picked the separate screen on Dec 16.</p>
 <div class="frames">
   <figure>
     <figcaption>B1. TikTok handle verified</figcaption>
@@ -625,15 +741,6 @@
       <div class="ph-foot"><button class="ph-btn">Next</button><div class="ph-home"></div></div>
     </div>
     <p class="note">Yes opens the optional video link in the same card. There is no room for the how-to-check tip, so "Not sure" just saves and our team follows up.</p>
-  </figure>
-  <figure class="txt">
-    <figcaption>Why I recommend A</figcaption>
-    <ul>
-      <li><strong>We have to build the standalone screen anyway.</strong> Creators already in the portal have passed Add socials, so they need a screen of its own to answer on. A reuses that screen in onboarding.</li>
-      <li><strong>The Add socials screen is live and busy</strong>: two handles, verification states, and the follow prompt.</li>
-      <li><strong>A has room</strong> for the video link and the how-to-check tip, and can make the answer required.</li>
-      <li><strong>B's advantage:</strong> no extra screen, and the question sits right under the TikTok handle. It needs one new small component (the three-choice row).</li>
-    </ul>
   </figure>
 </div>
 
@@ -745,6 +852,7 @@
   <tr><td>Birthday</td><td>Date</td><td>Required in onboarding. Editable in Settings.</td></tr>
   <tr><td>TikTok Shop status</td><td>Yes, No, Not sure, or unanswered</td><td>Only asked when a TikTok handle exists. Unanswered must stay distinct from No.</td></tr>
   <tr><td>TikTok Shop proof link</td><td>URL, optional</td><td>Only shown after Yes.</td></tr>
+  <tr><td>Wants the tutorial</td><td>Yes or no</td><td>Only shown after No. Our team needs a list of everyone who ticked it. Clear it if the answer changes to Yes.</td></tr>
   <tr><td>TikTok Shop verified</td><td>Yes or no, set by our team</td><td>Not creator-facing. See item 3 on the Product work tab.</td></tr>
 </table>
 
@@ -754,6 +862,8 @@
   <li><strong>Is there a minimum age?</strong> If yes, the birthday screen needs an under-age state. <span class="tag open">Open</span></li>
   <li><strong>Where birthday sits.</strong> Drawn here before "How do you want to collaborate." It could also go wherever legal name and country are asked. <span class="tag open">Open</span> Julia, Nathan</li>
   <li><strong>TikTok Shop before or after Stats screenshots.</strong> Drawn after, as the last socials screen. <span class="tag open">Open</span> Julia, Nathan</li>
+  <li><strong>Not sure: pictures on the screen (A4) or in a sheet (A5, A6).</strong> <span class="tag open">Open</span> Julia, Nathan</li>
+  <li><strong>The tutorial content and who sends it.</strong> Draft above. Needs checking against TikTok's own policy. <span class="tag open">Open</span> Julia, Katie</li>
   <li><strong>Tony's review of the TikTok Shop wording.</strong> <span class="tag open">Open</span></li>
   <li><strong>Title font.</strong> The Figma titles use National 2 Narrow Extrabold. This page shows Barlow Condensed as a stand-in.</li>
 </ul>
@@ -776,7 +886,8 @@
     function valid(){ var m = bd.value.match(/^(\d{2}) \/ (\d{2}) \/ (\d{4})$/); if(!m) return false; var d = new Date(+m[3], +m[1]-1, +m[2]); return d.getMonth()===+m[1]-1 && d.getDate()===+m[2] && +m[3]>1900 && d < new Date(); }
     function sync(){ var ok = true; if(bd){ var full = bd.value.length===14; ok = valid(); err.hidden = !(full && !ok); help.hidden = !err.hidden; bd.parentNode.classList.toggle('err', full && !ok); } btn.disabled = !(ok && (!os.length || pick)); }
     if(bd) bd.addEventListener('input', function(){ var d = bd.value.replace(/\D/g,'').slice(0,8), o = d.slice(0,2); if(d.length>2) o += ' / ' + d.slice(2,4); if(d.length>4) o += ' / ' + d.slice(4); bd.value = o; sync(); });
-    os.forEach(function(o){ o.addEventListener('click', function(){ pick = o.dataset.v; os.forEach(function(x){ x.classList.toggle('on', x===o); }); ph.querySelector('.ph-reveal.yes').hidden = pick!=='yes'; ph.querySelector('.ph-reveal.unsure').hidden = pick!=='unsure'; sync(); }); });
+    os.forEach(function(o){ o.addEventListener('click', function(){ pick = o.dataset.v; os.forEach(function(x){ x.classList.toggle('on', x===o); }); ph.querySelector('.ph-reveal.yes').hidden = pick!=='yes'; ph.querySelector('.ph-reveal.no').hidden = pick!=='no'; ph.querySelector('.ph-reveal.unsure').hidden = pick!=='unsure'; sync(); }); });
+    var ck = ph.querySelector('.ph-check'); if(ck) ck.addEventListener('click', function(){ ck.classList.toggle('on'); });
   });
 })();
 </script>
