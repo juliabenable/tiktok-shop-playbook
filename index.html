@@ -390,158 +390,179 @@
 <section class="panel" id="panel-options" hidden>
 
 <h2>Our TikTok Shop options</h2>
-<p>For Tony and Julia. Written Dec 22 after standup. It lays out what we could do about TikTok Shop, from nothing to a full integration, what each step gets us, and what we still do not know.</p>
+<p>For Tony and Julia. Draft 2, Dec 22. Rewritten after Julia's two calls today: start every step that needs TikTok's or a brand's authorization now, and we are fine with sales not going through our links.</p>
 
 <div class="box">
   <p><strong>The short version</strong></p>
   <ul>
-    <li><strong>A TikTok video can earn through our link or through a TikTok Shop tag, not both.</strong> TikTok penalizes a video that tags a Shop product and also sends viewers to another link. So each campaign has to pick a lane.</li>
-    <li><strong>In the TikTok Shop lane, the sale never touches our links.</strong> TikTok tracks it, the brand sees it in Seller Center, and the creator is paid by TikTok. We see nothing unless the brand or the creator lets us in.</li>
-    <li><strong>One route is built for a company like us: TikTok's agency program (TAP).</strong> The agency brings the creators and earns a share of each sale. It is step 5 below.</li>
-    <li><strong>There are five steps we can take, and they stack.</strong> Each one adds something: knowing who is approved, knowing who sells, inviting creators for the brand, seeing the sales, and earning on them.</li>
-    <li><strong>My recommendation:</strong> do step 1 in January by hand (already underway), collect sales proof by hand for Tony's ask, apply for API access now because approval is the slow part, and ask TikTok about the agency program at the same time, and choose between steps 3, 4 and 5 after the first pilot campaign. <span class="tag proposed">Proposed</span> Julia, Dec 22</li>
+    <li><strong>A TikTok video earns through our link or through a TikTok Shop tag, not both.</strong> In a TikTok Shop campaign the sale stays inside TikTok. <span class="tag agreed">Agreed</span> Julia, Dec 22: we are fine with that.</li>
+    <li><strong>TikTok has three partner programs and one developer program, and all four fit a part of what we do.</strong> We can apply to all of them from one Partner Center account.</li>
+    <li><strong>Every approval is a wait, so we start them all now.</strong> <span class="tag agreed">Agreed</span> Julia, Dec 22. The work by hand runs in parallel and does not wait for any of them.</li>
+    <li><strong>Two things I found today in TikTok's own docs change the picture.</strong> As an agency we can link to a creator and see their TikTok Shop numbers with no code at all. And the phrase Julia quoted, "Seller and Scalable Creator Match-Up (TAP)", is the one partner category that has its own API.</li>
   </ul>
 </div>
 
-<h3>Why we have to choose</h3>
+<h3>Start now: the four authorizations</h3>
+<p>All four begin at the same place: a TikTok Shop Partner Center account for the US (partner.us.tiktokshop.com). At sign-up you pick a role, "TikTok Shop Partner" for the three agency programs or "Developer" for apps, enter company details, pick service categories, and TikTok reviews each one.</p>
 <table>
-  <tr><th>What we know</th><th>Where it comes from</th></tr>
-  <tr><td>Small brands want it. Tony's estimate: about 75% of brands around $2,000 a month sell on TikTok Shop, and Q1 will be largely about them.</td><td class="w">Tony, standup Dec 22</td></tr>
-  <tr><td>Tagging a Shop product and saying "link in bio" in the same video is a violation. A Crocs creator lost points and had the product tag removed; Katie has seen a second case.</td><td class="w">Crocs, Dec 17 and 18. Our reading of the violation, not confirmed with TikTok</td></tr>
-  <tr><td>Today our Crocs and Pair money runs through our own links. A Shop tag bypasses them, so we cannot count those sales.</td><td class="w">Julia and Katie, Dec 18</td></tr>
-  <tr><td>Brands find TikTok's own tools for finding and messaging creators poor. Tony has heard this on several sales calls.</td><td class="w">Tony and Julia, standup Dec 22</td></tr>
-  <tr><td>A creator who applied to PMD through TikTok Shop was not accepted there, and got the campaign through us.</td><td class="w">Julia, standup Dec 22</td></tr>
-</table>
-
-<h3>The five steps</h3>
-<table>
-  <tr><th style="width:26%">Step</th><th>What it is</th><th>What it takes</th><th style="width:14%">When</th></tr>
+  <tr><th style="width:24%">What we apply for</th><th>What it lets us do</th><th>What TikTok asks for</th><th style="width:17%">Status</th></tr>
   <tr>
-    <td><strong>1. Match and brief, by hand</strong><br><span class="tag agreed">Agreed</span> Tony, Dec 11</td>
-    <td>We ask creators if they are approved for TikTok Shop and match on it. The brief tells them to tag the Shop product and not mention any other link. The brand invites them in Seller Center and reads the sales there.</td>
-    <td>The onboarding question (with Nathan), a filter for matching, one line in the brief. No TikTok access needed.</td>
-    <td>January</td>
+    <td><strong>A. Creator Matchmaking (TAP)</strong><br><span class="muted">In the API docs: "Seller and Scalable Creator Match-Up (TAP)"</span></td>
+    <td>Run campaigns for brands. The brand registers products and sets a total commission. We choose the creators, send them the product links, and set how the commission is split between them and us. TikTok pays both sides.</td>
+    <td>Company details. A W-9 with our EIN. A linked bank account.</td>
+    <td><span class="tag proposed">Proposed</span> apply now</td>
   </tr>
   <tr>
-    <td><strong>2. Proof of sales, by hand</strong><br><span class="tag proposed">Proposed</span> Tony, Dec 22</td>
-    <td>We ask creators who said Yes for a screenshot of their TikTok Shop dashboard, so matching can favor the ones who sell.</td>
-    <td>A message from Hannah, or one optional upload field. Someone reads the screenshots.</td>
-    <td>January</td>
+    <td><strong>B. Creator Service (CAP)</strong></td>
+    <td>Link to our creators by username. When a creator accepts, we see their TikTok Shop data in Partner Center, with no code. Up to 100 link requests a day.</td>
+    <td>The same account, plus tax and payment details. Each link carries a management fee of 1% to 100% of the creator's commission; the lowest setting is 1%.</td>
+    <td><span class="tag proposed">Proposed</span> apply now</td>
   </tr>
   <tr>
-    <td><strong>3. Creator connects their TikTok Shop</strong><br><span class="tag open">Open</span></td>
-    <td>A "Connect TikTok Shop" button. The creator authorizes us and we read their affiliate profile, their orders and their earnings from TikTok.</td>
-    <td>A TikTok Shop partner app, approved for affiliate access, plus the connect step in the app.</td>
-    <td>After approval</td>
+    <td><strong>C. Seller Service: Seller affiliate management</strong></td>
+    <td>Work inside a brand's shop on its creator program: pick products, set commissions, launch campaigns that invite creators. The brand authorizes us.</td>
+    <td>The same account. Each brand authorizes our service.</td>
+    <td><span class="tag proposed">Proposed</span> apply now</td>
   </tr>
   <tr>
-    <td><strong>4. Brand connects their shop</strong><br><span class="tag open">Open</span></td>
-    <td>The brand authorizes us on its Seller account. We can search TikTok's creator marketplace, send collaboration invites and messages, handle sample requests, and read every affiliate order by creator.</td>
-    <td>The same app approval, and each brand has to authorize us.</td>
-    <td>After approval</td>
-  </tr>
-  <tr>
-    <td><strong>5. Become a TikTok agency partner (TAP)</strong><br><span class="tag open">Open</span></td>
-    <td>We join TikTok's agency program, now called Creator Matchmaking. A brand opens a partner campaign, we bring the creators, and we take a share of the commission on each sale. This is the closest match to what we already do.</td>
-    <td>TikTok's approval as an agency. TikTok does not publish the requirements.</td>
-    <td>Not before a pilot</td>
+    <td><strong>D. Developer app</strong></td>
+    <td>Build "Connect TikTok Shop" into our product. A creator authorizes us and we read their profile, orders and earnings. A brand authorizes us and we read every affiliate order by creator. As a TAP we can also read our own campaign orders.</td>
+    <td>A developer registration, three apps, a compliance review, and a partner manager adding us to the creator list. Steps in the next section.</td>
+    <td><span class="tag proposed">Proposed</span> apply now</td>
   </tr>
 </table>
-<p class="muted">Staying out of TikTok Shop entirely is also possible: briefs say "link in bio only, do not tag a Shop product." That keeps sales on our links and loses the brands who asked for TikTok Shop.</p>
+<div class="box">
+  <p><strong>Before anyone fills in the form</strong></p>
+  <ul>
+    <li><strong>Company details cannot be changed once approved,</strong> and they apply to every category and to payouts. TikTok says so in the onboarding guide. Whoever holds our legal entity details should fill this in.</li>
+    <li><strong>No more than three partner accounts per company.</strong> Extra ones get the application rejected. So one account, not one per person.</li>
+    <li><strong>The sign-up email receives all of TikTok's notices.</strong> Use a shared inbox, not a personal one.</li>
+    <li><strong>Review times are not published.</strong> For the app, TikTok itself says the compliance review can take three weeks or more.</li>
+  </ul>
+</div>
 
-<h3>Step 5 in detail: the agency route (TAP)</h3>
-<p>Julia raised this on Dec 22 ("Seller and Scalable Creator Match-Up (TAP)"). I could not find that exact phrase on TikTok's pages; it may be the name of the app category in Partner Center. What TikTok's Seller Academy says about the program, pages updated Dec 11, 2026:</p>
+<h3>The partner app (D): how we go through it</h3>
+<p>Julia asked on Dec 22 how the app application works. These are TikTok's own steps, from its Affiliate API guide and Create your App page. Nisarg does the build; someone with our company details does the registration.</p>
+<table>
+  <tr><th style="width:5%"></th><th>Step</th><th>What TikTok says</th></tr>
+  <tr><td class="n">1</td><td><strong>Register as an app developer.</strong> In Partner Center choose "For app developers (ISVs)", then the category App developer, Customer Engagement, Affiliate.</td><td>The category decides which API scopes we can ask for. It cannot be changed afterwards; a wrong choice means a new app.</td></tr>
+  <tr><td class="n">2</td><td><strong>Create three apps.</strong> Affiliate (public) for the real launch, Affiliate (custom) for testing, Connector (custom) for the non-affiliate APIs.</td><td>For each: name, market (US), seller type, turn on Enable API, a redirect URL and a webhook URL on our server.</td></tr>
+  <tr><td class="n">3</td><td><strong>Start the compliance review of the public app straight away.</strong></td><td>"US and UK partners should start compliance/legal review early because it can take three or more weeks."</td></tr>
+  <tr><td class="n">4</td><td><strong>Give our App Key to a TikTok partner manager</strong> so the app is put on the creator authorization list.</td><td>Without this the creator-side API does not work. We do not have a partner manager yet; the route is a ticket in Partner Center.</td></tr>
+  <tr><td class="n">5</td><td><strong>Request the scopes in Manage API.</strong> Affiliate Information (creator profile), Read Creator Affiliate Collaborations (creator's orders), Read Seller Affiliate Collaborations (brand's affiliate orders), plus the partner campaign scopes if we are a TAP.</td><td>Some scopes need approval. A creator can also grant only part of what we ask for.</td></tr>
+  <tr><td class="n">6</td><td><strong>Build and test</strong> against a development shop and a test creator account that TikTok provides.</td><td>While the app is in development only its owner can authorize it.</td></tr>
+  <tr><td class="n">7</td><td><strong>Launch.</strong> Creators connect through a link on shop.tiktok.com; brands authorize through TikTok's services site.</td><td>A public app is reviewed before it is listed. A private (custom) app is reviewed once it reaches 25 brand authorizations.</td></tr>
+</table>
+<p class="muted">What I would do first: steps 1 to 4 this week, because 3 and 4 are the waits. A private app may be enough to connect PMD alone while the public one is in review, but TikTok's guide still asks for the creator list step, so I would not count on a shortcut.</p>
+
+<h3>Start now: what we ask brands and creators for</h3>
+<table>
+  <tr><th style="width:24%">Ask</th><th>What it gives us</th><th style="width:22%">Who</th></tr>
+  <tr><td><strong>PMD: an Affiliate Manager seat in Seller Center</strong></td><td>We see and run the creator side of their shop for campaign 2, before any API exists. It is a limited seat: it does not open products, orders or ads.</td><td class="w">Tony or Katie asks. <span class="tag proposed">Proposed</span></td></tr>
+  <tr><td><strong>PMD: their Shop Code</strong></td><td>Once we are a TAP, a campaign can be restricted to named shops by Shop Code (Seller Center, My Account, Seller Profile). Up to 100 codes per campaign.</td><td class="w">Katie. <span class="tag proposed">Proposed</span></td></tr>
+  <tr><td><strong>Creators: the TikTok Shop question</strong></td><td>The list of who says they are approved.</td><td class="w">Nathan, Julia. <span class="tag agreed">Agreed</span></td></tr>
+  <tr><td><strong>Creators: their numbers</strong></td><td>See the next section.</td><td class="w">Katie, Olivia. <span class="tag proposed">Proposed</span></td></tr>
+</table>
+
+<h3>What creators can upload for us today</h3>
+<p>Julia asked on Dec 22 whether creators can upload any stats while we match by hand. They can: every approved creator has a sales dashboard inside TikTok. What I would ask for, smallest first:</p>
+<table>
+  <tr><th style="width:30%">Ask</th><th>What it tells us</th><th style="width:28%">How sure</th></tr>
+  <tr><td><strong>1. The Monetization screen</strong> showing "TikTok Shop for Creator" under Active programs</td><td>They are approved. This is the check already in the onboarding "Not sure" sheet.</td><td>Seen on one real account (Julia's screenshot, Dec 16)</td></tr>
+  <tr><td><strong>2. The TikTok Shop analytics overview, last 28 days</strong></td><td>Sales value, items sold and commission earned for the period. The one number Tony asked for.</td><td>From general knowledge of the creator dashboard. Not yet walked on a real account</td></tr>
+  <tr><td><strong>3. Their top videos by sales</strong></td><td>Whether sales come from one hit or from steady posting, and in which product category.</td><td>Same as 2</td></tr>
+  <tr><td><strong>4. A link to one video with a product tagged</strong></td><td>Proof anyone can open, with no screenshot to fake. Already an optional field after "Yes".</td><td>Built into the onboarding draft</td></tr>
+</table>
+<p class="muted">A screenshot is a snapshot and can be edited, so it is good enough to rank creators and not good enough to promise a brand a number. Linking through Creator Service (B) or the app (D) replaces it with TikTok's own figures. Next step: ask one creator we know to walk us through their dashboard so the ask uses the exact screen names.</p>
+
+<h3>The agency program (TAP) in detail</h3>
 <div class="cols">
-  <div class="box"><p><strong>How it works</strong></p><ul>
-    <li>TikTok now calls it the Creator Matchmaking tool, "formerly TAP." Sellers use it to run partner campaigns with agencies.</li>
-    <li>Three kinds of campaign: started by the seller, started by the agency, or set up by TikTok.</li>
-    <li><strong>The agency picks the creators.</strong> TikTok says brands "cannot directly choose creators" in these campaigns.</li>
-    <li>The agency approves sample requests, from its own sample budget.</li>
-    <li>TikTok's advice to sellers: 3 to 4 weeks of setup, at least 5 months, and 200 to 500 sampled creators per campaign.</li>
+  <div class="box"><p><strong>How a campaign runs</strong></p><ul>
+    <li>We create the campaign in Partner Center: dates, what it is about, and the commission we require.</li>
+    <li>It is open to all sellers or limited to named shops by Shop Code.</li>
+    <li>The brand registers products and sets the total commission. We approve or reject each product.</li>
+    <li>We export product links, or a product list, and send them to creators. Creators add the product to their showcase and post.</li>
+    <li>Creators "do not have to be managed by the agency."</li>
+    <li>The brand sees orders and commission for the campaign in Seller Center and can export them.</li>
   </ul></div>
   <div class="box"><p><strong>The money</strong></p><ul>
-    <li>A partner campaign must pay at least 5 points more commission than the brand's open plan. TikTok recommends 10 or more.</li>
-    <li>The agency decides how to split that extra between itself and creators. TikTok says agencies typically keep the 5 and may pass 2 to 3 to creators.</li>
-    <li>Agencies can also charge the brand a service fee per product, settled through the tool. No rate is given.</li>
-    <li>Example, my arithmetic: open plan at 15%, partner campaign at 20%. On a $40 sale the creator gets 15% = $6.00 and the agency gets 5% = $2.00.</li>
+    <li>The brand's rate is the total, paid to us and the creators together.</li>
+    <li>We set the creators' share, anywhere up to the total. TikTok's own example: total 30%, creators 15%, agency 15%.</li>
+    <li>Seller Academy tells brands a partner campaign must pay at least 5 points over their open plan.</li>
+    <li>The split is settled by TikTok, into the bank account linked at sign-up.</li>
+    <li>My arithmetic on TikTok's example: on a $40 sale, 30% is $12.00; creators get $6.00 and we get $6.00.</li>
   </ul></div>
 </div>
 <div class="box">
   <p><strong>What this means for us</strong> <span class="tag proposed">Proposed</span> Julia, Dec 22</p>
   <ul>
-    <li><strong>It fits our pitch.</strong> "We bring the creators" is the agency's job in this program, and it is the one route where we earn on sales.</li>
-    <li><strong>It does not fit our promise of choice.</strong> Our brands review and approve creators. In partner campaigns the brand does not choose them. We would need to keep the approval step on our side, before we add creators to the TikTok campaign.</li>
-    <li><strong>The scale is different.</strong> TikTok talks about hundreds of sampled creators over five months. Our campaigns are tens of creators over weeks.</li>
-    <li><strong>Getting in is the unknown.</strong> TikTok says it favors agencies with a strong sales record. We have none on TikTok Shop yet, which is another reason to run a pilot first.</li>
+    <li><strong>It is our model inside TikTok.</strong> We pick the creators, the brand pays on results, and creators need not be signed to us.</li>
+    <li><strong>The brand does not choose creators in TikTok's tool.</strong> Our approval step stays in our portal: the brand approves there, then we send links only to approved creators.</li>
+    <li><strong>We could take no share at all.</strong> Setting the creators' share equal to the total keeps our income as the campaign fee and still gives us the campaign's order data.</li>
+    <li><strong>Seller Academy describes a much bigger scale,</strong> 200 to 500 sampled creators over five months, and says TikTok favors agencies with a sales record. Whether a first application from us is accepted is unknown until we apply.</li>
   </ul>
 </div>
 
-<h3>What each step answers</h3>
+<h3>What each route answers</h3>
 <table>
-  <tr><th></th><th>1. Match and brief</th><th>2. Screenshots</th><th>3. Creator connects</th><th>4. Brand connects</th><th>5. Agency</th></tr>
-  <tr><td><strong>Who is approved?</strong></td><td>Their word</td><td>Their word, plus a picture</td><td>Verified. Only an approved creator can connect</td><td>Not for our own list</td><td>Same as 4</td></tr>
-  <tr><td><strong>Who actually sells?</strong></td><td>No</td><td>A snapshot, read by hand</td><td>Their orders and earnings. No single total</td><td>Sales for the last 30 days, if the creator shares them</td><td>Same as 4</td></tr>
-  <tr><td><strong>Can we invite creators for the brand?</strong></td><td>The brand does it</td><td>The brand does it</td><td>No</td><td>Yes</td><td>Yes. We choose them; the brand cannot</td></tr>
-  <tr><td><strong>Can we show campaign sales?</strong></td><td>If the brand sends an export or gives us a seat</td><td>Same as 1</td><td>Only for creators who connected</td><td>Yes, per creator and per video</td><td>Yes</td></tr>
-  <tr><td><strong>Do we earn on the sale?</strong></td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes: the extra commission, at least 5 points, plus a service fee</td></tr>
+  <tr><th></th><th>By hand</th><th>B. Creator Service link</th><th>D. Creator connects in our app</th><th>C. Brand authorizes us</th><th>A. Agency campaign (TAP)</th></tr>
+  <tr><td><strong>Who is approved?</strong></td><td>Their word, plus a screenshot</td><td>Verified: only a TikTok Shop creator can accept</td><td>Verified: only a TikTok Shop creator can connect</td><td>Not for our own list</td><td>Not for our own list</td></tr>
+  <tr><td><strong>Who actually sells?</strong></td><td>A screenshot</td><td>Their data in Partner Center</td><td>Their orders and earnings</td><td>30-day sales per creator, if the creator shares them</td><td>Sales in our campaigns</td></tr>
+  <tr><td><strong>Can we invite creators for the brand?</strong></td><td>The brand does it</td><td>No</td><td>No</td><td>Yes</td><td>Yes, we send the links</td></tr>
+  <tr><td><strong>Can we show campaign sales?</strong></td><td>With the brand's export or a seat</td><td>For linked creators</td><td>For connected creators</td><td>Yes, per creator and per video</td><td>Yes, for our campaigns</td></tr>
+  <tr><td><strong>Do we earn on the sale?</strong></td><td>No</td><td>At least 1% of the creator's commission</td><td>No</td><td>No</td><td>Whatever split we set, from zero up</td></tr>
+  <tr><td><strong>Does it need code?</strong></td><td>No</td><td>No</td><td>Yes</td><td>No for the seat, yes for the API</td><td>No to run it, yes to pull orders into our portal</td></tr>
 </table>
-<p class="muted">Steps 3 and 4 answer different questions. Step 3 is about our creators: who is real, who sells. Step 4 is about a brand's campaign: finding, inviting and counting. Tony's "sourcing arm" idea is step 4. His ask for creators' sales numbers is step 2 now and step 3 later.</p>
 
-<h3>The money question</h3>
-<div class="box">
-  <ul>
-    <li><strong>In steps 1 to 4 our income is the campaign fee only.</strong> The commission goes from the brand to the creator through TikTok.</li>
-    <li><strong>That changes what we promise creators.</strong> Our $50 first-sale bonus and leaderboard count sales on our links. In a TikTok Shop campaign they would have nothing to count unless we can read the orders (steps 3 or 4).</li>
-    <li><strong>Only step 5 gives us a share of sales:</strong> the extra commission on partner campaigns, at least 5 points above the brand's open rate.</li>
-    <li><strong>Julia's question from Dec 18:</strong> could Benable run its own TikTok Shop? Not researched yet. <span class="tag open">Open</span></li>
-  </ul>
-</div>
-
-<h3>What I would do, in order</h3>
+<h3>The plan</h3>
 <table>
-  <tr><th style="width:5%"></th><th>Action</th><th>Why now</th><th style="width:18%">Who</th></tr>
-  <tr><td class="n">1</td><td>Ship the TikTok Shop question in onboarding and to creators already in the portal.</td><td>Everything else needs the list.</td><td class="w">Nathan, Julia. <span class="tag agreed">Agreed</span></td></tr>
-  <tr><td class="n">2</td><td>Add one rule to every TikTok brief: tag the Shop product or use our link, never both. State which one the campaign uses.</td><td>It stops the violations today, with no build.</td><td class="w">Julia, Katie. <span class="tag proposed">Proposed</span></td></tr>
-  <tr><td class="n">3</td><td>Ask creators who answer Yes for a dashboard screenshot.</td><td>Gives Tony sales numbers in January.</td><td class="w">Katie, Olivia. <span class="tag proposed">Proposed</span></td></tr>
-  <tr><td class="n">4</td><td>Register as a TikTok Shop developer and apply for affiliate access. In the same conversation, ask TikTok what it takes to join the agency program.</td><td>Approval is the slow part: sources say 7 working days to 3 weeks or more.</td><td class="w">Nisarg, Julia. <span class="tag proposed">Proposed</span></td></tr>
-  <tr><td class="n">5</td><td>Run one TikTok Shop campaign by hand (PMD's next one) and ask the brand for an Affiliate Manager seat in Seller Center.</td><td>Shows what the brand side really looks like before we build on it.</td><td class="w">Katie, Julia. <span class="tag proposed">Proposed</span></td></tr>
-  <tr><td class="n">6</td><td>Then decide between steps 3, 4 and 5.</td><td>By then we know the approval outcome and what the pilot needed.</td><td class="w">Tony, Julia</td></tr>
+  <tr><th style="width:5%"></th><th>Action</th><th style="width:20%">Who</th><th style="width:16%">When</th></tr>
+  <tr><td class="n">1</td><td>Open one Partner Center account for Benable and apply for Creator Matchmaking, Creator Service and Seller Service. Have the legal entity details, EIN and bank account ready.</td><td class="w">Tony (company details), Julia</td><td class="w">This week</td></tr>
+  <tr><td class="n">2</td><td>Register as an app developer, create the three apps, start the compliance review, and open a ticket to get on the creator authorization list.</td><td class="w">Nisarg</td><td class="w">This week</td></tr>
+  <tr><td class="n">3</td><td>Ask PMD for an Affiliate Manager seat and their Shop Code for campaign 2.</td><td class="w">Tony or Katie</td><td class="w">Before campaign 2</td></tr>
+  <tr><td class="n">4</td><td>Ship the TikTok Shop question, and ask creators who say Yes for the two screenshots.</td><td class="w">Nathan, Katie, Olivia</td><td class="w">January</td></tr>
+  <tr><td class="n">5</td><td>Add one rule to every TikTok brief: tag the Shop product or use our link, never both, and say which one this campaign uses.</td><td class="w">Julia, Katie</td><td class="w">Now</td></tr>
+  <tr><td class="n">6</td><td>Run PMD campaign 2 by hand in Seller Center. Move it to an agency campaign the day Creator Matchmaking is approved.</td><td class="w">Katie, Julia</td><td class="w">January</td></tr>
+  <tr><td class="n">7</td><td>As approvals land: link our "Yes" creators through Creator Service, then build the connect step in the app.</td><td class="w">Julia, Nisarg</td><td class="w">On approval</td></tr>
 </table>
+<p class="muted">All rows are <span class="tag proposed">Proposed</span> by Julia, Dec 22, except the TikTok Shop question in row 4, which is agreed. I can prepare the answers for the application forms; creating the accounts and accepting TikTok's terms has to be done by someone at Benable.</p>
 
 <h3>Decisions for Tony</h3>
 <ul>
-  <li><strong>Are we fine earning the fee only on TikTok Shop campaigns,</strong> or do we apply to be a TikTok agency partner and earn on sales too? <span class="tag open">Open</span></li>
-  <li><strong>Which matters more first: knowing which of our creators sell (step 3), or sourcing and counting for the brand (step 4)?</strong> <span class="tag open">Open</span></li>
-  <li><strong>What do creator bonuses look like in a TikTok Shop campaign,</strong> where we cannot count sales on day one? <span class="tag open">Open</span></li>
-  <li><strong>Should a campaign ever mix lanes,</strong> for example TikTok Shop on TikTok and our link on Instagram? It looks allowed, since the rule is per video, but I have not confirmed it. <span class="tag open">Open</span></li>
+  <li><strong>Who signs Benable up,</strong> given the company details are locked once approved? <span class="tag open">Open</span></li>
+  <li><strong>Do we take a share of commission in agency campaigns, or keep the fee only?</strong> Both are possible; the split is ours to set. <span class="tag open">Open</span></li>
+  <li><strong>Are we willing to take 1% of a creator's commission</strong> in exchange for seeing their real numbers through Creator Service? It is the lowest TikTok allows, and the creator must agree to it. <span class="tag open">Open</span></li>
+  <li><strong>What do creator bonuses look like in a TikTok Shop campaign?</strong> Our first-sale bonus and leaderboard count sales on our links. <span class="tag open">Open</span></li>
 </ul>
 
 <h3>How sure this is</h3>
 <table>
   <tr><th>Claim</th><th>How sure</th></tr>
-  <tr><td>The brand-side API returns affiliate orders per creator, with content type, commission rate and settlement status, up to three months per request.</td><td><span class="tag fact">Checked</span> Read in TikTok's partner docs, Dec 18</td></tr>
-  <tr><td>A creator authorizing an app is proof they are a TikTok Shop affiliate.</td><td><span class="tag fact">Checked</span> TikTok's partner docs, Dec 18</td></tr>
-  <tr><td>The creator-side API returns the creator's own profile, orders and earnings, and has no endpoint for a total sales figure.</td><td>One third-party guide (MomentIQ, Aug 2026). Field names not seen</td></tr>
-  <tr><td>The brand-side API returns a creator's 30-day sales, missing when the creator has not allowed data sharing.</td><td>One third-party guide (SellerMate, checked Dec 14, 2026)</td></tr>
-  <tr><td>Affiliate access is off by default and needs a TikTok account manager's approval.</td><td>Third-party guides quoting TikTok</td></tr>
-  <tr><td>Review time.</td><td>Sources disagree: 7 working days (SellerMate) or three weeks or more (Datapika)</td></tr>
-  <tr><td>Whether a platform like ours qualifies for either authorization.</td><td>Unknown. Only TikTok can answer</td></tr>
-  <tr><td>Agency campaigns pay at least 5 points over the open plan, the agency sets the split, and the brand cannot choose creators.</td><td><span class="tag fact">Checked</span> TikTok Seller Academy, updated Dec 11, 2026</td></tr>
-  <tr><td>What it takes to be accepted as an agency, the service fee rate, and when agencies are paid.</td><td>Unknown. Not on TikTok's public pages</td></tr>
-  <tr><td>TikTok takes a 6% referral fee on these sales.</td><td>One third-party agency blog. Not on TikTok's pages</td></tr>
+  <tr><td>How agency campaigns work, the commission split and TikTok's 30/15/15 example, Shop Codes, W-9 and bank account.</td><td><span class="tag fact">Checked</span> TikTok Partner Center docs, "US TikTok Shop Affiliate Partner (TAP)", read Dec 22</td></tr>
+  <tr><td>Partner authorization exists only for the "Seller and Scalable Creator Match-Up (TAP)" category.</td><td><span class="tag fact">Checked</span> Partner authorization guide, read Dec 22</td></tr>
+  <tr><td>Linking to a creator gives access to their data, carries a fee of 1% to 100%, lasts two months the first time and up to a year after, 100 requests a day.</td><td><span class="tag fact">Checked</span> Partner Center docs, "Linking with Creators for Data Authorization and Commission Sharing (US only)", read Dec 22</td></tr>
+  <tr><td>Sign-up steps, locked company details, three partners per company.</td><td><span class="tag fact">Checked</span> "[US] Agency Partner Onboard Guide", read Dec 22</td></tr>
+  <tr><td>The app steps: Affiliate category, three apps, compliance review of three weeks or more, App Key to a partner manager, category locked once chosen, review at 25 authorizations.</td><td><span class="tag fact">Checked</span> "Affiliate API Solution Guide", "Create your App" and "App Category Selection Guide", read Dec 22</td></tr>
+  <tr><td>Creator authorization: only a real TikTok Shop creator can authorize; an app in development accepts only its owner.</td><td><span class="tag fact">Checked</span> Creator and Partner authorization guides, read Dec 22</td></tr>
+  <tr><td>The brand-side API returns affiliate orders per creator, with commission and settlement status.</td><td><span class="tag fact">Checked</span> TikTok partner docs, read Dec 18</td></tr>
+  <tr><td>Partner campaigns must pay at least 5 points over the open plan; brands cannot choose creators.</td><td><span class="tag fact">Checked</span> TikTok Seller Academy, updated Dec 11, 2026</td></tr>
+  <tr><td>Exactly which numbers Creator Service shows for a linked creator.</td><td>Not read. The docs say "their data in Data Compass"</td></tr>
+  <tr><td>What the creator's own dashboard shows and what it is called.</td><td>General knowledge. Needs a walk-through on a real account</td></tr>
+  <tr><td>What the Affiliate Manager seat can and cannot see.</td><td>From my Dec 18 reading of Seller Center roles. Not seen in a real shop</td></tr>
+  <tr><td>Whether TikTok will approve a company with no TikTok Shop sales record, and how long review takes.</td><td>Unknown until we apply</td></tr>
 </table>
-<p class="muted">TikTok's partner docs did not load for me today, so the third-party rows could not be checked against the source.</p>
 
 <h3>Sources</h3>
 <ul>
-  <li>Standup, Dec 22, 2026 (Granola)</li>
-  <li>Julia and Katie on Pair and TikTok Shop tracking, Dec 18, 2026 (Granola)</li>
-  <li><a href="https://bemomentiq.com/blog/tiktok-shop-affiliate-apis-explained">TikTok Shop Affiliate APIs: Creator, Partner, and Seller</a> (MomentIQ, Aug 13, 2026)</li>
-  <li><a href="https://build.sellermate.ai/guides/tiktok-shop-affiliate-and-ads-data">TikTok Shop affiliate API and ads data</a> (SellerMate, checked Dec 14, 2026)</li>
-  <li><a href="https://dev.to/pikacho/tiktok-shop-api-how-official-access-works-and-what-1112-products-show-about-prices-and-sales-e5i">TikTok Shop API: how official access works</a> (Datapika, Nov 2026)</li>
-  <li><a href="https://seller-us.tiktok.com/university/essay?knowledge_id=6543118107477774&lang=en">[TAP] Creator Matchmaking Tool, seller view</a> (TikTok Seller Academy, updated Dec 11, 2026)</li>
-  <li><a href="https://seller-us.tiktok.com/university/essay?knowledge_id=6557925297211150">[TAP] Creator Matchmaking Tool, exclusive campaigns</a> (TikTok Seller Academy, updated Dec 11, 2026)</li>
-  <li><a href="https://partner.tiktokshop.com/docv2/page/partner-authorization-guide">TikTok Shop Partner Center: authorization guide</a></li>
+  <li>Standup, Dec 22, 2026, and Julia and Katie, Dec 18, 2026 (Granola)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/us-tiktok-shop-affiliate-partner-tap">US TikTok Shop Affiliate Partner (TAP)</a> (TikTok Partner Center)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/660357886d72f402e3b598fe">Linking with Creators for Data Authorization and Commission Sharing (US only)</a> (TikTok Partner Center)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/683f1353f979330480b82080">[US] Agency Partner Onboard Guide</a> (TikTok Partner Center)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/64f1989064ed2e0295f3c1b5">Partner service categories</a> (TikTok Partner Center)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/affiliate-integration">Affiliate API Solution Guide</a>, <a href="https://partner.tiktokshop.com/docv2/page/create-your-app">Create your App</a> and <a href="https://partner.tiktokshop.com/docv2/page/hulvi36o">App Category Selection Guide</a> (TikTok Partner Center)</li>
+  <li><a href="https://partner.tiktokshop.com/docv2/page/partner-authorization-guide">Partner authorization guide</a> and <a href="https://partner.tiktokshop.com/docv2/page/creator-authorization-guide">Creator authorization guide</a> (TikTok Partner Center)</li>
+  <li><a href="https://seller-us.tiktok.com/university/essay?knowledge_id=6543118107477774&lang=en">[TAP] Creator Matchmaking Tool, seller view</a> (TikTok Seller Academy)</li>
+  <li><a href="https://bemomentiq.com/blog/tiktok-shop-affiliate-apis-explained">TikTok Shop Affiliate APIs</a> (MomentIQ) and <a href="https://build.sellermate.ai/guides/tiktok-shop-affiliate-and-ads-data">affiliate API and ads data</a> (SellerMate), for review times</li>
 </ul>
 
 </section>
